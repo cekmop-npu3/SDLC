@@ -1,0 +1,95 @@
+@startuml
+skinparam classAttributeIconSize 0
+class MainWindow <<boundary>> {
+  - timer: TimerController
+  - tasks: TaskService
+  + showTimer(): void
+  + showAnalytics(): void
+}
+class TaskController {
+  - tasks: TaskService
+  + create(title: string): Task
+  + setActive(id: int): void
+}
+class AnalyticsController {
+  - analytics: AnalyticsService
+  + getSummary(): AnalyticsSummary
+  + exportCsv(): void
+}
+class SettingsController {
+  - settings: SettingsService
+  + load(): Settings
+  + save(data: Settings): void
+}
+class SessionController {
+  - journal: SessionJournal
+  + finish(): Session
+  + interrupt(): Session
+}
+class TimerController <<control>> {
+  - settings: Settings
+  - state: TimerState
+  + start(taskId: int): bool
+  + pause(): bool
+  + finishCurrent(): Session
+}
+class TaskService { + create(title: string, plan: int): Task
+  + incrementProgress(id: int): void }
+class SessionJournal { + append(session: Session): void
+  + filter(criteria: Filter): List<Session> }
+class AnalyticsService { + summarize(filter: Filter): AnalyticsSummary }
+class SettingsService { + load(): Settings
+  + save(settings: Settings): void }
+class NotificationService { + showPhaseChanged(phase: Phase): void }
+class JsonRepository { + saveTasks(items: List<Task>): void
+  + saveSessions(items: List<Session>): void }
+class CsvExporter { + exportSessions(items: List<Session>): File }
+interface IStorage { + load(): Data
+  + save(data: Data): void }
+class JsonStorage { + atomicWrite(): void }
+class CsvFile { + write(): void }
+class Task { - id: int
+  - title: string
+  - plannedPomodoros: int
+  - completedPomodoros: int }
+class Session { - id: int
+  - durationMinutes: int
+  - phase: Phase
+  - status: SessionStatus }
+class Settings { - workMinutes: int
+  - shortBreakMinutes: int
+  - longBreakMinutes: int }
+class AnalyticsSummary { - completedPomodoros: int
+  - focusMinutes: int }
+enum TimerState { Idle
+  Running
+  Paused }
+enum Phase { Work
+  ShortBreak
+  LongBreak }
+enum SessionStatus { Completed
+  Interrupted }
+
+MainWindow --> TimerController
+MainWindow --> TaskService
+MainWindow --> AnalyticsController
+TaskController --> TaskService
+AnalyticsController --> AnalyticsService
+SettingsController --> SettingsService
+SessionController --> SessionJournal
+TimerController --> Settings
+TimerController --> Session
+TaskService --> Task
+SessionJournal *-- Session
+AnalyticsService --> SessionJournal
+CsvExporter --> SessionJournal
+JsonRepository --> Task
+JsonRepository --> Session
+JsonRepository ..|> IStorage
+JsonStorage ..> JsonRepository
+CsvExporter --> CsvFile
+TimerController --> TimerState
+TimerController --> NotificationService
+Session --> Phase
+Session --> SessionStatus
+@enduml

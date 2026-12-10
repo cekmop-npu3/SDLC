@@ -1,0 +1,1207 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Создано Microsoft Visio, экспорт SVG component.svg Б — Компоненты -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events"
+		xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="11.6929in" height="8.26772in"
+		viewBox="0 0 841.89 595.276" xml:space="preserve" color-interpolation-filters="sRGB" class="st13">
+	<v:documentProperties v:langID="1033" v:viewMarkup="false">
+		<v:userDefs>
+			<v:ud v:nameU="msvNoAutoConnect" v:val="VT0(0):26"/>
+			<v:ud v:nameU="visV14CFF" v:prompt="" v:val="VT0(1):26"/>
+			<v:ud v:nameU="visFlowchartType" v:prompt="" v:val="VT4(CrossFunctional)"/>
+		</v:userDefs>
+	</v:documentProperties>
+
+	<style type="text/css">
+	<![CDATA[
+		.st1 {fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.65}
+		.st2 {fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st3 {fill:#000000;font-family:Times New Roman;font-size:0.833336em}
+		.st4 {font-size:1em}
+		.st5 {fill:#000000;font-family:Times New Roman;font-size:0.916672em}
+		.st6 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.65}
+		.st7 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st8 {marker-end:url(#mrkr12-159);stroke:#000000;stroke-dasharray:4.55,3.25;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.65}
+		.st9 {fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.20504731861199}
+		.st10 {fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.65}
+		.st11 {fill:#000000;font-family:Times New Roman;font-size:0.708344em}
+		.st12 {fill:#000000;font-family:Times New Roman;font-size:0.666664em}
+		.st13 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<defs id="Markers">
+		<g id="lend12">
+			<path d="M 3 1 L 0 0 L 3 -1 " style="stroke-linecap:round;stroke-linejoin:round;fill:none"/>
+		</g>
+		<marker id="mrkr12-159" class="st9" v:arrowType="12" v:arrowSize="2" orient="auto" markerUnits="strokeWidth"
+				overflow="visible">
+			<use xlink:href="#lend12" transform="scale(-4.8769230769231,-4.8769230769231) "/>
+		</marker>
+	</defs>
+	<g v:mID="16" v:index="1" v:groupContext="foregroundPage">
+		<v:userDefs>
+			<v:ud v:nameU="CompCount" v:prompt="" v:val="VT0(60):26"/>
+			<v:ud v:nameU="ReqInterfaceCnt" v:prompt="" v:val="VT0(16):26"/>
+			<v:ud v:nameU="ProInterfaceCnt" v:prompt="" v:val="VT0(14):26"/>
+		</v:userDefs>
+		<title>Б — Компоненты Pomodoro</title>
+		<v:pageProperties v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24" v:shadowOffsetX="9"
+				v:shadowOffsetY="-9"/>
+		<v:layer v:name="Контейнер" v:index="0"/>
+		<v:layer v:name="Соединительная линия" v:index="1"/>
+		<g id="group10-1" transform="translate(345.685,-31.1811)" v:mID="10" v:groupContext="group" v:layerMember="0">
+			<v:userDefs>
+				<v:ud v:nameU="Stereotype" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="Label" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="MinWidth" v:prompt="" v:val="VT0(2.244094488189):24"/>
+				<v:ud v:nameU="MinHeight" v:prompt="" v:val="VT0(0.6496062992126):24"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(17):26"/>
+				<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Container)"/>
+				<v:ud v:nameU="msvShapeCategories" v:prompt="" v:val="VT4(ContainerStyleDefaults)"/>
+				<v:ud v:nameU="msvSDContainerMargin" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+				<v:ud v:nameU="msvSDContainerResize" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDContainerLocked" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoHighlight" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoRibbon" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerStyle" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="msvSDContainerStyleCount" v:prompt="" v:val="VT0(14):26"/>
+				<v:ud v:nameU="msvSDContainerRequiredCategories" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="msvSDContainerExcludedCategories" v:prompt="" v:val="VT4(DoNotContain)"/>
+				<v:ud v:nameU="msvSDHeadingStyle" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDHeadingStyleCount" v:prompt="" v:val="VT0(4):26"/>
+				<v:ud v:nameU="HeadingSide" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingSpan" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="HeadingAlign" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="RTL" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="StereotypeOffset" v:prompt="" v:val="VT0(0.06):24"/>
+				<v:ud v:nameU="TextOffset" v:prompt="" v:val="VT0(0.0212):24"/>
+				<v:ud v:nameU="Label" v:prompt="" v:val="VT0(50):26"/>
+			</v:userDefs>
+			<title>Компонент.10</title>
+			<g id="shape11-2" v:mID="11" v:groupContext="shape" v:layerMember="0">
+				<title>Лист.11</title>
+				<rect x="0" y="102.047" width="278.079" height="493.228" class="st1"/>
+			</g>
+			<g id="group12-4" transform="translate(263.055,-478.205)" v:mID="12" v:groupContext="group" v:layerMember="0">
+				<title>Лист.12</title>
+				<g id="shape13-5" v:mID="13" v:groupContext="shape" v:layerMember="0" transform="translate(2.96548,1.13687E-13)">
+					<title>Лист.13</title>
+					<rect x="0" y="583.937" width="8.37311" height="11.3386" class="st2"/>
+				</g>
+				<g id="shape14-7" v:mID="14" v:groupContext="shape" v:layerMember="0" transform="translate(-0.0436099,-7.26547)">
+					<title>Лист.14</title>
+					<rect x="0" y="593.575" width="5.66929" height="1.70079" class="st2"/>
+				</g>
+				<g id="shape15-9" v:mID="15" v:groupContext="shape" v:layerMember="0" transform="translate(-0.0436099,-3.00506)">
+					<title>Лист.15</title>
+					<rect x="0" y="593.575" width="5.66929" height="1.70079" class="st2"/>
+				</g>
+			</g>
+			<g id="shape17-11" v:mID="17" v:groupContext="shape" v:layerMember="0" transform="translate(0,-454.961)">
+				<title>Лист.17</title>
+				<desc>&#60;&#60;subsystem&#62;&#62; Локальное ядро C++20</desc>
+				<v:userDefs>
+					<v:ud v:nameU="Label" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="Label" v:prompt="" v:val="VT0(50):26"/>
+				</v:userDefs>
+				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
+				<v:textRect cx="124.724" cy="576.85" width="232.45" height="36.8504"/>
+				<text x="42.33" y="579.85" class="st3" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>&#60;&#60;subsystem&#62;&#62; Локальное ядро C++20</text>			</g>
+		</g>
+		<g id="group2-13" transform="translate(59.3858,-155.906)" v:mID="2" v:groupContext="group" v:layerMember="0">
+			<v:userDefs>
+				<v:ud v:nameU="Stereotype" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="Label" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="MinWidth" v:prompt="" v:val="VT0(2.244094488189):24"/>
+				<v:ud v:nameU="MinHeight" v:prompt="" v:val="VT0(0.6496062992126):24"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(17):26"/>
+				<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Container)"/>
+				<v:ud v:nameU="msvShapeCategories" v:prompt="" v:val="VT4(ContainerStyleDefaults)"/>
+				<v:ud v:nameU="msvSDContainerMargin" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+				<v:ud v:nameU="msvSDContainerResize" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDContainerLocked" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoHighlight" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoRibbon" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerStyle" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="msvSDContainerStyleCount" v:prompt="" v:val="VT0(14):26"/>
+				<v:ud v:nameU="msvSDContainerRequiredCategories" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="msvSDContainerExcludedCategories" v:prompt="" v:val="VT4(DoNotContain)"/>
+				<v:ud v:nameU="msvSDHeadingStyle" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDHeadingStyleCount" v:prompt="" v:val="VT0(4):26"/>
+				<v:ud v:nameU="HeadingSide" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingSpan" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="HeadingAlign" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="RTL" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="StereotypeOffset" v:prompt="" v:val="VT0(0.06):24"/>
+				<v:ud v:nameU="TextOffset" v:prompt="" v:val="VT0(0.0212):24"/>
+				<v:ud v:nameU="Label" v:prompt="" v:val="VT0(49):26"/>
+			</v:userDefs>
+			<title>Компонент</title>
+			<g id="shape3-14" v:mID="3" v:groupContext="shape" v:layerMember="0">
+				<title>Лист.3</title>
+				<rect x="0" y="226.772" width="221.386" height="368.504" class="st1"/>
+			</g>
+			<g id="group4-16" transform="translate(206.362,-353.48)" v:mID="4" v:groupContext="group" v:layerMember="0">
+				<title>Лист.4</title>
+				<g id="shape5-17" v:mID="5" v:groupContext="shape" v:layerMember="0" transform="translate(2.96548,1.13687E-13)">
+					<title>Лист.5</title>
+					<rect x="0" y="583.937" width="8.37311" height="11.3386" class="st2"/>
+				</g>
+				<g id="shape6-19" v:mID="6" v:groupContext="shape" v:layerMember="0" transform="translate(-0.0436099,-7.26547)">
+					<title>Лист.6</title>
+					<rect x="0" y="593.575" width="5.66929" height="1.70079" class="st2"/>
+				</g>
+				<g id="shape7-21" v:mID="7" v:groupContext="shape" v:layerMember="0" transform="translate(-0.0436099,-3.00506)">
+					<title>Лист.7</title>
+					<rect x="0" y="593.575" width="5.66929" height="1.70079" class="st2"/>
+				</g>
+			</g>
+			<g id="shape9-23" v:mID="9" v:groupContext="shape" v:layerMember="0" transform="translate(0,-330.236)">
+				<title>Лист.9</title>
+				<desc>&#60;&#60;subsystem&#62;&#62; Клиентская часть WinAPI</desc>
+				<v:userDefs>
+					<v:ud v:nameU="Label" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="Label" v:prompt="" v:val="VT0(49):26"/>
+				</v:userDefs>
+				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
+				<v:textRect cx="96.378" cy="576.85" width="175.75" height="36.8504"/>
+				<text x="25.59" y="573.85" class="st3" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>&#60;&#60;subsystem&#62;&#62; Клиентская часть <tspan
+							x="79.71" dy="1.2em" class="st4">WinAPI</tspan></text>			</g>
+		</g>
+		<g id="group18-26" transform="translate(99.2126,-405.354)" v:mID="18" v:groupContext="group" v:layerMember="0">
+			<v:userDefs>
+				<v:ud v:nameU="Stereotype" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="Label" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="MinWidth" v:prompt="" v:val="VT0(2.244094488189):24"/>
+				<v:ud v:nameU="MinHeight" v:prompt="" v:val="VT0(0.6496062992126):24"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(17):26"/>
+				<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Container)"/>
+				<v:ud v:nameU="msvShapeCategories" v:prompt="" v:val="VT4(ContainerStyleDefaults)"/>
+				<v:ud v:nameU="msvSDContainerMargin" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+				<v:ud v:nameU="msvSDContainerResize" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDContainerLocked" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoHighlight" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoRibbon" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerStyle" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="msvSDContainerStyleCount" v:prompt="" v:val="VT0(14):26"/>
+				<v:ud v:nameU="msvSDContainerRequiredCategories" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="msvSDContainerExcludedCategories" v:prompt="" v:val="VT4(DoNotContain)"/>
+				<v:ud v:nameU="msvSDHeadingStyle" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDHeadingStyleCount" v:prompt="" v:val="VT0(4):26"/>
+				<v:ud v:nameU="HeadingSide" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingSpan" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="HeadingAlign" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="RTL" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="StereotypeOffset" v:prompt="" v:val="VT0(0.06):24"/>
+				<v:ud v:nameU="TextOffset" v:prompt="" v:val="VT0(0.0212):24"/>
+				<v:ud v:nameU="Label" v:prompt="" v:val="VT0(51):26"/>
+			</v:userDefs>
+			<title>Компонент.18</title>
+			<g id="shape19-27" v:mID="19" v:groupContext="shape" v:layerMember="0">
+				<title>Лист.19</title>
+				<rect x="0" y="549.921" width="141.732" height="45.3543" class="st1"/>
+			</g>
+			<g id="group20-29" transform="translate(126.709,-30.3307)" v:mID="20" v:groupContext="group" v:layerMember="0">
+				<title>Лист.20</title>
+				<g id="shape21-30" v:mID="21" v:groupContext="shape" v:layerMember="0" transform="translate(2.96548,1.13687E-13)">
+					<title>Лист.21</title>
+					<rect x="0" y="583.937" width="8.37311" height="11.3386" class="st2"/>
+				</g>
+				<g id="shape22-32" v:mID="22" v:groupContext="shape" v:layerMember="0" transform="translate(-0.0436099,-7.26547)">
+					<title>Лист.22</title>
+					<rect x="0" y="593.575" width="5.66929" height="1.70079" class="st2"/>
+				</g>
+				<g id="shape23-34" v:mID="23" v:groupContext="shape" v:layerMember="0" transform="translate(-0.0436099,-3.00506)">
+					<title>Лист.23</title>
+					<rect x="0" y="593.575" width="5.66929" height="1.70079" class="st2"/>
+				</g>
+			</g>
+			<g id="shape25-36" v:mID="25" v:groupContext="shape" v:layerMember="0">
+				<title>Лист.25</title>
+				<desc>MainWindow</desc>
+				<v:userDefs>
+					<v:ud v:nameU="Label" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="Label" v:prompt="" v:val="VT0(51):26"/>
+				</v:userDefs>
+				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
+				<v:textRect cx="68.0315" cy="572.598" width="119.06" height="45.3543"/>
+				<text x="37.48" y="575.9" class="st5" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>MainWindow</text>			</g>
+		</g>
+		<g id="group26-38" transform="translate(99.2126,-306.142)" v:mID="26" v:groupContext="group" v:layerMember="0">
+			<v:userDefs>
+				<v:ud v:nameU="Stereotype" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="Label" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="MinWidth" v:prompt="" v:val="VT0(2.244094488189):24"/>
+				<v:ud v:nameU="MinHeight" v:prompt="" v:val="VT0(0.6496062992126):24"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(17):26"/>
+				<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Container)"/>
+				<v:ud v:nameU="msvShapeCategories" v:prompt="" v:val="VT4(ContainerStyleDefaults)"/>
+				<v:ud v:nameU="msvSDContainerMargin" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+				<v:ud v:nameU="msvSDContainerResize" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDContainerLocked" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoHighlight" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoRibbon" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerStyle" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="msvSDContainerStyleCount" v:prompt="" v:val="VT0(14):26"/>
+				<v:ud v:nameU="msvSDContainerRequiredCategories" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="msvSDContainerExcludedCategories" v:prompt="" v:val="VT4(DoNotContain)"/>
+				<v:ud v:nameU="msvSDHeadingStyle" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDHeadingStyleCount" v:prompt="" v:val="VT0(4):26"/>
+				<v:ud v:nameU="HeadingSide" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingSpan" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="HeadingAlign" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="RTL" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="StereotypeOffset" v:prompt="" v:val="VT0(0.06):24"/>
+				<v:ud v:nameU="TextOffset" v:prompt="" v:val="VT0(0.0212):24"/>
+				<v:ud v:nameU="Label" v:prompt="" v:val="VT0(52):26"/>
+			</v:userDefs>
+			<title>Компонент.26</title>
+			<g id="shape27-39" v:mID="27" v:groupContext="shape" v:layerMember="0">
+				<title>Лист.27</title>
+				<rect x="0" y="549.921" width="141.732" height="45.3543" class="st1"/>
+			</g>
+			<g id="group28-41" transform="translate(126.709,-30.3307)" v:mID="28" v:groupContext="group" v:layerMember="0">
+				<title>Лист.28</title>
+				<g id="shape29-42" v:mID="29" v:groupContext="shape" v:layerMember="0" transform="translate(2.96548,1.13687E-13)">
+					<title>Лист.29</title>
+					<rect x="0" y="583.937" width="8.37311" height="11.3386" class="st2"/>
+				</g>
+				<g id="shape30-44" v:mID="30" v:groupContext="shape" v:layerMember="0" transform="translate(-0.0436099,-7.26547)">
+					<title>Лист.30</title>
+					<rect x="0" y="593.575" width="5.66929" height="1.70079" class="st2"/>
+				</g>
+				<g id="shape31-46" v:mID="31" v:groupContext="shape" v:layerMember="0" transform="translate(-0.0436099,-3.00506)">
+					<title>Лист.31</title>
+					<rect x="0" y="593.575" width="5.66929" height="1.70079" class="st2"/>
+				</g>
+			</g>
+			<g id="shape33-48" v:mID="33" v:groupContext="shape" v:layerMember="0">
+				<title>Лист.33</title>
+				<desc>TaskView</desc>
+				<v:userDefs>
+					<v:ud v:nameU="Label" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="Label" v:prompt="" v:val="VT0(52):26"/>
+				</v:userDefs>
+				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
+				<v:textRect cx="68.0315" cy="572.598" width="119.06" height="45.3543"/>
+				<text x="45.43" y="575.9" class="st5" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>TaskView</text>			</g>
+		</g>
+		<g id="group34-50" transform="translate(99.2126,-189.921)" v:mID="34" v:groupContext="group" v:layerMember="0">
+			<v:userDefs>
+				<v:ud v:nameU="Stereotype" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="Label" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="MinWidth" v:prompt="" v:val="VT0(2.244094488189):24"/>
+				<v:ud v:nameU="MinHeight" v:prompt="" v:val="VT0(0.6496062992126):24"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(17):26"/>
+				<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Container)"/>
+				<v:ud v:nameU="msvShapeCategories" v:prompt="" v:val="VT4(ContainerStyleDefaults)"/>
+				<v:ud v:nameU="msvSDContainerMargin" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+				<v:ud v:nameU="msvSDContainerResize" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDContainerLocked" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoHighlight" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoRibbon" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerStyle" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="msvSDContainerStyleCount" v:prompt="" v:val="VT0(14):26"/>
+				<v:ud v:nameU="msvSDContainerRequiredCategories" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="msvSDContainerExcludedCategories" v:prompt="" v:val="VT4(DoNotContain)"/>
+				<v:ud v:nameU="msvSDHeadingStyle" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDHeadingStyleCount" v:prompt="" v:val="VT0(4):26"/>
+				<v:ud v:nameU="HeadingSide" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingSpan" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="HeadingAlign" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="RTL" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="StereotypeOffset" v:prompt="" v:val="VT0(0.06):24"/>
+				<v:ud v:nameU="TextOffset" v:prompt="" v:val="VT0(0.0212):24"/>
+				<v:ud v:nameU="Label" v:prompt="" v:val="VT0(53):26"/>
+			</v:userDefs>
+			<title>Компонент.34</title>
+			<g id="shape35-51" v:mID="35" v:groupContext="shape" v:layerMember="0">
+				<title>Лист.35</title>
+				<rect x="0" y="532.913" width="141.732" height="62.3622" class="st1"/>
+			</g>
+			<g id="group36-53" transform="translate(126.709,-47.3386)" v:mID="36" v:groupContext="group" v:layerMember="0">
+				<title>Лист.36</title>
+				<g id="shape37-54" v:mID="37" v:groupContext="shape" v:layerMember="0" transform="translate(2.96548,1.13687E-13)">
+					<title>Лист.37</title>
+					<rect x="0" y="583.937" width="8.37311" height="11.3386" class="st2"/>
+				</g>
+				<g id="shape38-56" v:mID="38" v:groupContext="shape" v:layerMember="0" transform="translate(-0.0436099,-7.26547)">
+					<title>Лист.38</title>
+					<rect x="0" y="593.575" width="5.66929" height="1.70079" class="st2"/>
+				</g>
+				<g id="shape39-58" v:mID="39" v:groupContext="shape" v:layerMember="0" transform="translate(-0.0436099,-3.00506)">
+					<title>Лист.39</title>
+					<rect x="0" y="593.575" width="5.66929" height="1.70079" class="st2"/>
+				</g>
+			</g>
+			<g id="shape41-60" v:mID="41" v:groupContext="shape" v:layerMember="0">
+				<title>Лист.41</title>
+				<desc>AnalyticsView SettingsView</desc>
+				<v:userDefs>
+					<v:ud v:nameU="Label" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="Label" v:prompt="" v:val="VT0(53):26"/>
+				</v:userDefs>
+				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
+				<v:textRect cx="68.0315" cy="564.094" width="119.06" height="62.3622"/>
+				<text x="35.04" y="560.79" class="st5" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>AnalyticsView<v:newlineChar/><tspan
+							x="38.39" dy="1.2em" class="st4">SettingsView</tspan></text>			</g>
+		</g>
+		<g id="group42-63" transform="translate(385.512,-405.354)" v:mID="42" v:groupContext="group" v:layerMember="0">
+			<v:userDefs>
+				<v:ud v:nameU="Stereotype" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="Label" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="MinWidth" v:prompt="" v:val="VT0(2.244094488189):24"/>
+				<v:ud v:nameU="MinHeight" v:prompt="" v:val="VT0(0.6496062992126):24"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(17):26"/>
+				<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Container)"/>
+				<v:ud v:nameU="msvShapeCategories" v:prompt="" v:val="VT4(ContainerStyleDefaults)"/>
+				<v:ud v:nameU="msvSDContainerMargin" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+				<v:ud v:nameU="msvSDContainerResize" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDContainerLocked" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoHighlight" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoRibbon" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerStyle" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="msvSDContainerStyleCount" v:prompt="" v:val="VT0(14):26"/>
+				<v:ud v:nameU="msvSDContainerRequiredCategories" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="msvSDContainerExcludedCategories" v:prompt="" v:val="VT4(DoNotContain)"/>
+				<v:ud v:nameU="msvSDHeadingStyle" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDHeadingStyleCount" v:prompt="" v:val="VT0(4):26"/>
+				<v:ud v:nameU="HeadingSide" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingSpan" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="HeadingAlign" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="RTL" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="StereotypeOffset" v:prompt="" v:val="VT0(0.06):24"/>
+				<v:ud v:nameU="TextOffset" v:prompt="" v:val="VT0(0.0212):24"/>
+				<v:ud v:nameU="Label" v:prompt="" v:val="VT0(54):26"/>
+			</v:userDefs>
+			<title>Компонент.42</title>
+			<g id="shape43-64" v:mID="43" v:groupContext="shape" v:layerMember="0">
+				<title>Лист.43</title>
+				<rect x="0" y="549.921" width="198.425" height="45.3543" class="st1"/>
+			</g>
+			<g id="group44-66" transform="translate(183.402,-30.3307)" v:mID="44" v:groupContext="group" v:layerMember="0">
+				<title>Лист.44</title>
+				<g id="shape45-67" v:mID="45" v:groupContext="shape" v:layerMember="0" transform="translate(2.96548,1.13687E-13)">
+					<title>Лист.45</title>
+					<rect x="0" y="583.937" width="8.37311" height="11.3386" class="st2"/>
+				</g>
+				<g id="shape46-69" v:mID="46" v:groupContext="shape" v:layerMember="0" transform="translate(-0.0436099,-7.26547)">
+					<title>Лист.46</title>
+					<rect x="0" y="593.575" width="5.66929" height="1.70079" class="st2"/>
+				</g>
+				<g id="shape47-71" v:mID="47" v:groupContext="shape" v:layerMember="0" transform="translate(-0.0436099,-3.00506)">
+					<title>Лист.47</title>
+					<rect x="0" y="593.575" width="5.66929" height="1.70079" class="st2"/>
+				</g>
+			</g>
+			<g id="shape49-73" v:mID="49" v:groupContext="shape" v:layerMember="0">
+				<title>Лист.49</title>
+				<desc>TimerController</desc>
+				<v:userDefs>
+					<v:ud v:nameU="Label" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="Label" v:prompt="" v:val="VT0(54):26"/>
+				</v:userDefs>
+				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
+				<v:textRect cx="96.378" cy="572.598" width="175.75" height="45.3543"/>
+				<text x="60.33" y="575.9" class="st5" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>TimerController</text>			</g>
+		</g>
+		<g id="group50-75" transform="translate(385.512,-306.142)" v:mID="50" v:groupContext="group" v:layerMember="0">
+			<v:userDefs>
+				<v:ud v:nameU="Stereotype" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="Label" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="MinWidth" v:prompt="" v:val="VT0(2.244094488189):24"/>
+				<v:ud v:nameU="MinHeight" v:prompt="" v:val="VT0(0.6496062992126):24"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(17):26"/>
+				<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Container)"/>
+				<v:ud v:nameU="msvShapeCategories" v:prompt="" v:val="VT4(ContainerStyleDefaults)"/>
+				<v:ud v:nameU="msvSDContainerMargin" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+				<v:ud v:nameU="msvSDContainerResize" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDContainerLocked" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoHighlight" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoRibbon" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerStyle" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="msvSDContainerStyleCount" v:prompt="" v:val="VT0(14):26"/>
+				<v:ud v:nameU="msvSDContainerRequiredCategories" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="msvSDContainerExcludedCategories" v:prompt="" v:val="VT4(DoNotContain)"/>
+				<v:ud v:nameU="msvSDHeadingStyle" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDHeadingStyleCount" v:prompt="" v:val="VT0(4):26"/>
+				<v:ud v:nameU="HeadingSide" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingSpan" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="HeadingAlign" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="RTL" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="StereotypeOffset" v:prompt="" v:val="VT0(0.06):24"/>
+				<v:ud v:nameU="TextOffset" v:prompt="" v:val="VT0(0.0212):24"/>
+				<v:ud v:nameU="Label" v:prompt="" v:val="VT0(55):26"/>
+			</v:userDefs>
+			<title>Компонент.50</title>
+			<g id="shape51-76" v:mID="51" v:groupContext="shape" v:layerMember="0">
+				<title>Лист.51</title>
+				<rect x="0" y="549.921" width="198.425" height="45.3543" class="st1"/>
+			</g>
+			<g id="group52-78" transform="translate(183.402,-30.3307)" v:mID="52" v:groupContext="group" v:layerMember="0">
+				<title>Лист.52</title>
+				<g id="shape53-79" v:mID="53" v:groupContext="shape" v:layerMember="0" transform="translate(2.96548,1.13687E-13)">
+					<title>Лист.53</title>
+					<rect x="0" y="583.937" width="8.37311" height="11.3386" class="st2"/>
+				</g>
+				<g id="shape54-81" v:mID="54" v:groupContext="shape" v:layerMember="0" transform="translate(-0.0436099,-7.26547)">
+					<title>Лист.54</title>
+					<rect x="0" y="593.575" width="5.66929" height="1.70079" class="st2"/>
+				</g>
+				<g id="shape55-83" v:mID="55" v:groupContext="shape" v:layerMember="0" transform="translate(-0.0436099,-3.00506)">
+					<title>Лист.55</title>
+					<rect x="0" y="593.575" width="5.66929" height="1.70079" class="st2"/>
+				</g>
+			</g>
+			<g id="shape57-85" v:mID="57" v:groupContext="shape" v:layerMember="0">
+				<title>Лист.57</title>
+				<desc>TaskService</desc>
+				<v:userDefs>
+					<v:ud v:nameU="Label" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="Label" v:prompt="" v:val="VT0(55):26"/>
+				</v:userDefs>
+				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
+				<v:textRect cx="96.378" cy="572.598" width="175.75" height="45.3543"/>
+				<text x="69.19" y="575.9" class="st5" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>TaskService</text>			</g>
+		</g>
+		<g id="group58-87" transform="translate(385.512,-189.921)" v:mID="58" v:groupContext="group" v:layerMember="0">
+			<v:userDefs>
+				<v:ud v:nameU="Stereotype" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="Label" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="MinWidth" v:prompt="" v:val="VT0(2.244094488189):24"/>
+				<v:ud v:nameU="MinHeight" v:prompt="" v:val="VT0(0.6496062992126):24"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(17):26"/>
+				<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Container)"/>
+				<v:ud v:nameU="msvShapeCategories" v:prompt="" v:val="VT4(ContainerStyleDefaults)"/>
+				<v:ud v:nameU="msvSDContainerMargin" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+				<v:ud v:nameU="msvSDContainerResize" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDContainerLocked" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoHighlight" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoRibbon" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerStyle" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="msvSDContainerStyleCount" v:prompt="" v:val="VT0(14):26"/>
+				<v:ud v:nameU="msvSDContainerRequiredCategories" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="msvSDContainerExcludedCategories" v:prompt="" v:val="VT4(DoNotContain)"/>
+				<v:ud v:nameU="msvSDHeadingStyle" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDHeadingStyleCount" v:prompt="" v:val="VT0(4):26"/>
+				<v:ud v:nameU="HeadingSide" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingSpan" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="HeadingAlign" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="RTL" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="StereotypeOffset" v:prompt="" v:val="VT0(0.06):24"/>
+				<v:ud v:nameU="TextOffset" v:prompt="" v:val="VT0(0.0212):24"/>
+				<v:ud v:nameU="Label" v:prompt="" v:val="VT0(56):26"/>
+			</v:userDefs>
+			<title>Компонент.58</title>
+			<g id="shape59-88" v:mID="59" v:groupContext="shape" v:layerMember="0">
+				<title>Лист.59</title>
+				<rect x="0" y="532.913" width="198.425" height="62.3622" class="st1"/>
+			</g>
+			<g id="group60-90" transform="translate(183.402,-47.3386)" v:mID="60" v:groupContext="group" v:layerMember="0">
+				<title>Лист.60</title>
+				<g id="shape61-91" v:mID="61" v:groupContext="shape" v:layerMember="0" transform="translate(2.96548,1.13687E-13)">
+					<title>Лист.61</title>
+					<rect x="0" y="583.937" width="8.37311" height="11.3386" class="st2"/>
+				</g>
+				<g id="shape62-93" v:mID="62" v:groupContext="shape" v:layerMember="0" transform="translate(-0.0436099,-7.26547)">
+					<title>Лист.62</title>
+					<rect x="0" y="593.575" width="5.66929" height="1.70079" class="st2"/>
+				</g>
+				<g id="shape63-95" v:mID="63" v:groupContext="shape" v:layerMember="0" transform="translate(-0.0436099,-3.00506)">
+					<title>Лист.63</title>
+					<rect x="0" y="593.575" width="5.66929" height="1.70079" class="st2"/>
+				</g>
+			</g>
+			<g id="shape65-97" v:mID="65" v:groupContext="shape" v:layerMember="0">
+				<title>Лист.65</title>
+				<desc>AnalyticsService</desc>
+				<v:userDefs>
+					<v:ud v:nameU="Label" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="Label" v:prompt="" v:val="VT0(56):26"/>
+				</v:userDefs>
+				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
+				<v:textRect cx="96.378" cy="564.094" width="175.75" height="62.3622"/>
+				<text x="58.81" y="567.39" class="st5" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>AnalyticsService</text>			</g>
+		</g>
+		<g id="group66-99" transform="translate(385.512,-59.5276)" v:mID="66" v:groupContext="group" v:layerMember="0">
+			<v:userDefs>
+				<v:ud v:nameU="Stereotype" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="Label" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="MinWidth" v:prompt="" v:val="VT0(2.244094488189):24"/>
+				<v:ud v:nameU="MinHeight" v:prompt="" v:val="VT0(0.6496062992126):24"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(17):26"/>
+				<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Container)"/>
+				<v:ud v:nameU="msvShapeCategories" v:prompt="" v:val="VT4(ContainerStyleDefaults)"/>
+				<v:ud v:nameU="msvSDContainerMargin" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+				<v:ud v:nameU="msvSDContainerResize" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDContainerLocked" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoHighlight" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoRibbon" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerStyle" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="msvSDContainerStyleCount" v:prompt="" v:val="VT0(14):26"/>
+				<v:ud v:nameU="msvSDContainerRequiredCategories" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="msvSDContainerExcludedCategories" v:prompt="" v:val="VT4(DoNotContain)"/>
+				<v:ud v:nameU="msvSDHeadingStyle" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDHeadingStyleCount" v:prompt="" v:val="VT0(4):26"/>
+				<v:ud v:nameU="HeadingSide" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingSpan" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="HeadingAlign" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="RTL" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="StereotypeOffset" v:prompt="" v:val="VT0(0.06):24"/>
+				<v:ud v:nameU="TextOffset" v:prompt="" v:val="VT0(0.0212):24"/>
+				<v:ud v:nameU="Label" v:prompt="" v:val="VT0(57):26"/>
+			</v:userDefs>
+			<title>Компонент.66</title>
+			<g id="shape67-100" v:mID="67" v:groupContext="shape" v:layerMember="0">
+				<title>Лист.67</title>
+				<rect x="0" y="544.252" width="198.425" height="51.0236" class="st1"/>
+			</g>
+			<g id="group68-102" transform="translate(183.402,-36)" v:mID="68" v:groupContext="group" v:layerMember="0">
+				<title>Лист.68</title>
+				<g id="shape69-103" v:mID="69" v:groupContext="shape" v:layerMember="0" transform="translate(2.96548,1.13687E-13)">
+					<title>Лист.69</title>
+					<rect x="0" y="583.937" width="8.37311" height="11.3386" class="st2"/>
+				</g>
+				<g id="shape70-105" v:mID="70" v:groupContext="shape" v:layerMember="0" transform="translate(-0.0436099,-7.26547)">
+					<title>Лист.70</title>
+					<rect x="0" y="593.575" width="5.66929" height="1.70079" class="st2"/>
+				</g>
+				<g id="shape71-107" v:mID="71" v:groupContext="shape" v:layerMember="0" transform="translate(-0.0436099,-3.00506)">
+					<title>Лист.71</title>
+					<rect x="0" y="593.575" width="5.66929" height="1.70079" class="st2"/>
+				</g>
+			</g>
+			<g id="shape73-109" v:mID="73" v:groupContext="shape" v:layerMember="0">
+				<title>Лист.73</title>
+				<desc>JsonRepository</desc>
+				<v:userDefs>
+					<v:ud v:nameU="Label" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="Label" v:prompt="" v:val="VT0(57):26"/>
+				</v:userDefs>
+				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
+				<v:textRect cx="96.378" cy="569.764" width="175.75" height="51.0236"/>
+				<text x="62.46" y="573.06" class="st5" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>JsonRepository</text>			</g>
+		</g>
+		<g id="group74-111" transform="translate(705.827,-405.354)" v:mID="74" v:groupContext="group" v:layerMember="0">
+			<v:userDefs>
+				<v:ud v:nameU="Stereotype" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="Label" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="MinWidth" v:prompt="" v:val="VT0(2.244094488189):24"/>
+				<v:ud v:nameU="MinHeight" v:prompt="" v:val="VT0(0.6496062992126):24"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(17):26"/>
+				<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Container)"/>
+				<v:ud v:nameU="msvShapeCategories" v:prompt="" v:val="VT4(ContainerStyleDefaults)"/>
+				<v:ud v:nameU="msvSDContainerMargin" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+				<v:ud v:nameU="msvSDContainerResize" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDContainerLocked" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoHighlight" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoRibbon" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerStyle" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="msvSDContainerStyleCount" v:prompt="" v:val="VT0(14):26"/>
+				<v:ud v:nameU="msvSDContainerRequiredCategories" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="msvSDContainerExcludedCategories" v:prompt="" v:val="VT4(DoNotContain)"/>
+				<v:ud v:nameU="msvSDHeadingStyle" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDHeadingStyleCount" v:prompt="" v:val="VT0(4):26"/>
+				<v:ud v:nameU="HeadingSide" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingSpan" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="HeadingAlign" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="RTL" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="StereotypeOffset" v:prompt="" v:val="VT0(0.06):24"/>
+				<v:ud v:nameU="TextOffset" v:prompt="" v:val="VT0(0.0212):24"/>
+				<v:ud v:nameU="Label" v:prompt="" v:val="VT0(58):26"/>
+			</v:userDefs>
+			<title>Компонент.74</title>
+			<g id="shape75-112" v:mID="75" v:groupContext="shape" v:layerMember="0">
+				<title>Лист.75</title>
+				<rect x="0" y="549.921" width="119.055" height="45.3543" class="st1"/>
+			</g>
+			<g id="group76-114" transform="translate(104.031,-30.3307)" v:mID="76" v:groupContext="group" v:layerMember="0">
+				<title>Лист.76</title>
+				<g id="shape77-115" v:mID="77" v:groupContext="shape" v:layerMember="0" transform="translate(2.96548,1.13687E-13)">
+					<title>Лист.77</title>
+					<rect x="0" y="583.937" width="8.37311" height="11.3386" class="st2"/>
+				</g>
+				<g id="shape78-117" v:mID="78" v:groupContext="shape" v:layerMember="0" transform="translate(-0.0436099,-7.26547)">
+					<title>Лист.78</title>
+					<rect x="0" y="593.575" width="5.66929" height="1.70079" class="st2"/>
+				</g>
+				<g id="shape79-119" v:mID="79" v:groupContext="shape" v:layerMember="0" transform="translate(-0.0436099,-3.00506)">
+					<title>Лист.79</title>
+					<rect x="0" y="593.575" width="5.66929" height="1.70079" class="st2"/>
+				</g>
+			</g>
+			<g id="shape81-121" v:mID="81" v:groupContext="shape" v:layerMember="0">
+				<title>Лист.81</title>
+				<desc>Локальные JSON-файлы</desc>
+				<v:userDefs>
+					<v:ud v:nameU="Label" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="Label" v:prompt="" v:val="VT0(58):26"/>
+				</v:userDefs>
+				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
+				<v:textRect cx="56.6929" cy="572.598" width="96.38" height="45.3543"/>
+				<text x="14.42" y="569.3" class="st5" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>Локальные JSON-<tspan
+							x="41.3" dy="1.2em" class="st4">файлы</tspan></text>			</g>
+		</g>
+		<g id="group82-124" transform="translate(705.827,-59.5276)" v:mID="82" v:groupContext="group" v:layerMember="0">
+			<v:userDefs>
+				<v:ud v:nameU="Stereotype" v:prompt="" v:val="VT0(1):5"/>
+				<v:ud v:nameU="Label" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="MinWidth" v:prompt="" v:val="VT0(2.244094488189):24"/>
+				<v:ud v:nameU="MinHeight" v:prompt="" v:val="VT0(0.6496062992126):24"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(17):26"/>
+				<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Container)"/>
+				<v:ud v:nameU="msvShapeCategories" v:prompt="" v:val="VT4(ContainerStyleDefaults)"/>
+				<v:ud v:nameU="msvSDContainerMargin" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+				<v:ud v:nameU="msvSDContainerResize" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDContainerLocked" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoHighlight" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoRibbon" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerStyle" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="msvSDContainerStyleCount" v:prompt="" v:val="VT0(14):26"/>
+				<v:ud v:nameU="msvSDContainerRequiredCategories" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="msvSDContainerExcludedCategories" v:prompt="" v:val="VT4(DoNotContain)"/>
+				<v:ud v:nameU="msvSDHeadingStyle" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDHeadingStyleCount" v:prompt="" v:val="VT0(4):26"/>
+				<v:ud v:nameU="HeadingSide" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingSpan" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="HeadingAlign" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="RTL" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="StereotypeOffset" v:prompt="" v:val="VT0(0.06):24"/>
+				<v:ud v:nameU="TextOffset" v:prompt="" v:val="VT0(0.0212):24"/>
+				<v:ud v:nameU="Label" v:prompt="" v:val="VT0(59):26"/>
+			</v:userDefs>
+			<title>Компонент.82</title>
+			<g id="shape83-125" v:mID="83" v:groupContext="shape" v:layerMember="0">
+				<title>Лист.83</title>
+				<rect x="0" y="544.252" width="119.055" height="51.0236" class="st1"/>
+			</g>
+			<g id="group84-127" transform="translate(104.031,-36)" v:mID="84" v:groupContext="group" v:layerMember="0">
+				<title>Лист.84</title>
+				<g id="shape85-128" v:mID="85" v:groupContext="shape" v:layerMember="0" transform="translate(2.96548,1.13687E-13)">
+					<title>Лист.85</title>
+					<rect x="0" y="583.937" width="8.37311" height="11.3386" class="st2"/>
+				</g>
+				<g id="shape86-130" v:mID="86" v:groupContext="shape" v:layerMember="0" transform="translate(-0.0436099,-7.26547)">
+					<title>Лист.86</title>
+					<rect x="0" y="593.575" width="5.66929" height="1.70079" class="st2"/>
+				</g>
+				<g id="shape87-132" v:mID="87" v:groupContext="shape" v:layerMember="0" transform="translate(-0.0436099,-3.00506)">
+					<title>Лист.87</title>
+					<rect x="0" y="593.575" width="5.66929" height="1.70079" class="st2"/>
+				</g>
+			</g>
+			<g id="shape89-134" v:mID="89" v:groupContext="shape" v:layerMember="0">
+				<title>Лист.89</title>
+				<desc>&#60;&#60;external&#62;&#62; Windows Notification Center</desc>
+				<v:userDefs>
+					<v:ud v:nameU="Label" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="Label" v:prompt="" v:val="VT0(59):26"/>
+				</v:userDefs>
+				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
+				<v:textRect cx="56.6929" cy="569.764" width="96.38" height="51.0236"/>
+				<text x="26.57" y="559.86" class="st5" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>&#60;&#60;external&#62;&#62; <tspan
+							x="35.61" dy="1.2em" class="st4">Windows </tspan><tspan x="14.08" dy="1.2em" class="st4">Notification Center</tspan></text>			</g>
+		</g>
+		<g id="shape90-138" v:mID="90" v:groupContext="shape" transform="translate(276.378,-425.055)">
+			<title>Лист.90</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape91-140" v:mID="91" v:groupContext="shape" transform="translate(237.969,-425.055)">
+			<title>Лист.91</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape92-142" v:mID="92" v:groupContext="shape" transform="translate(382.535,-425.055)">
+			<title>Лист.92</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape93-144" v:mID="93" v:groupContext="shape" transform="translate(342.709,-425.055)">
+			<title>Лист.93</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape94-146" v:mID="94" v:groupContext="shape" transform="translate(243.921,-428.031)">
+			<title>Лист.94</title>
+			<path d="M0 595.28 L32.46 595.28" class="st6"/>
+		</g>
+		<g id="shape95-149" v:mID="95" v:groupContext="shape" transform="translate(250.866,-421.512)">
+			<title>Лист.95</title>
+			<path d="M6.52 595.28 L5.67 595.22 L4.83 595.05 L4.02 594.78 L3.26 594.4 L2.55 593.93 L1.91 593.37 L1.35 592.72 L0.87
+						 592.02 L0.5 591.25 L0.22 590.44 L0.06 589.61 L0 588.76 L0.06 587.9 L0.22 587.07 L0.5 586.26 L0.87 585.5
+						 L1.35 584.79 L1.91 584.15 L2.55 583.58 L3.26 583.11 L4.02 582.73 L4.83 582.46 L5.67 582.29 L6.52 582.24"
+					class="st7"/>
+		</g>
+		<g id="shape96-152" v:mID="96" v:groupContext="shape" transform="translate(336.189,-424.063)">
+			<title>Лист.96</title>
+			<ellipse cx="3.9685" cy="591.307" rx="3.9685" ry="3.9685" class="st1"/>
+		</g>
+		<g id="shape97-154" v:mID="97" v:groupContext="shape" transform="translate(282.331,-428.031)">
+			<title>Лист.97</title>
+			<path d="M0 595.28 L53.86 595.28" class="st8"/>
+		</g>
+		<g id="shape98-160" v:mID="98" v:groupContext="shape" transform="translate(279.78,-421.512)">
+			<title>Лист.98</title>
+			<path d="M6.52 595.28 L5.67 595.22 L4.83 595.05 L4.02 594.78 L3.26 594.4 L2.55 593.93 L1.91 593.37 L1.35 592.72 L0.87
+						 592.02 L0.5 591.25 L0.22 590.44 L0.06 589.61 L0 588.76 L0.06 587.9 L0.22 587.07 L0.5 586.26 L0.87 585.5
+						 L1.35 584.79 L1.91 584.15 L2.55 583.58 L3.26 583.11 L4.02 582.73 L4.83 582.46 L5.67 582.29 L6.52 582.24"
+					class="st7"/>
+		</g>
+		<g id="shape99-163" v:mID="99" v:groupContext="shape" transform="translate(344.126,762.52) rotate(180)">
+			<title>Лист.99</title>
+			<path d="M0 595.28 L1.42 595.28" class="st6"/>
+		</g>
+		<g id="shape100-166" v:mID="100" v:groupContext="shape" transform="translate(348.661,-428.031)">
+			<title>Лист.100</title>
+			<path d="M0 595.28 L33.87 595.28" class="st6"/>
+		</g>
+		<g id="shape101-169" v:mID="101" v:groupContext="shape" transform="translate(367.37,-424.063)">
+			<title>Лист.101</title>
+			<ellipse cx="3.9685" cy="591.307" rx="3.9685" ry="3.9685" class="st1"/>
+		</g>
+		<g id="shape102-171" v:mID="102" v:groupContext="shape" transform="translate(272.126,-436.535)">
+			<title>Лист.102</title>
+			<desc>WinAPI commands</desc>
+			<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
+			<v:textRect cx="41.1024" cy="582.52" width="82.21" height="25.5118"/>
+			<rect x="0" y="569.764" width="82.2047" height="25.5118" class="st10"/>
+			<text x="7.46" y="585.07" class="st11" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>WinAPI commands</text>		</g>
+		<g id="shape103-174" v:mID="103" v:groupContext="shape" transform="translate(266.315,-325.843)">
+			<title>Лист.103</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape104-176" v:mID="104" v:groupContext="shape" transform="translate(237.969,-325.843)">
+			<title>Лист.104</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape105-178" v:mID="105" v:groupContext="shape" transform="translate(382.535,-325.843)">
+			<title>Лист.105</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape106-180" v:mID="106" v:groupContext="shape" transform="translate(354.189,-325.843)">
+			<title>Лист.106</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape107-182" v:mID="107" v:groupContext="shape" transform="translate(243.921,-328.819)">
+			<title>Лист.107</title>
+			<path d="M0 595.28 L22.39 595.28" class="st6"/>
+		</g>
+		<g id="shape108-185" v:mID="108" v:groupContext="shape" transform="translate(250.866,-322.299)">
+			<title>Лист.108</title>
+			<path d="M6.52 595.28 L5.67 595.22 L4.83 595.05 L4.02 594.78 L3.26 594.4 L2.55 593.93 L1.91 593.37 L1.35 592.72 L0.87
+						 592.02 L0.5 591.25 L0.22 590.44 L0.06 589.61 L0 588.76 L0.06 587.9 L0.22 587.07 L0.5 586.26 L0.87 585.5
+						 L1.35 584.79 L1.91 584.15 L2.55 583.58 L3.26 583.11 L4.02 582.73 L4.83 582.46 L5.67 582.29 L6.52 582.24"
+					class="st7"/>
+		</g>
+		<g id="shape109-188" v:mID="109" v:groupContext="shape" transform="translate(336.189,-324.85)">
+			<title>Лист.109</title>
+			<ellipse cx="3.9685" cy="591.307" rx="3.9685" ry="3.9685" class="st1"/>
+		</g>
+		<g id="shape110-190" v:mID="110" v:groupContext="shape" transform="translate(272.268,-328.819)">
+			<title>Лист.110</title>
+			<path d="M0 595.28 L63.92 595.28" class="st8"/>
+		</g>
+		<g id="shape111-195" v:mID="111" v:groupContext="shape" transform="translate(279.78,-322.299)">
+			<title>Лист.111</title>
+			<path d="M6.52 595.28 L5.67 595.22 L4.83 595.05 L4.02 594.78 L3.26 594.4 L2.55 593.93 L1.91 593.37 L1.35 592.72 L0.87
+						 592.02 L0.5 591.25 L0.22 590.44 L0.06 589.61 L0 588.76 L0.06 587.9 L0.22 587.07 L0.5 586.26 L0.87 585.5
+						 L1.35 584.79 L1.91 584.15 L2.55 583.58 L3.26 583.11 L4.02 582.73 L4.83 582.46 L5.67 582.29 L6.52 582.24"
+					class="st7"/>
+		</g>
+		<g id="shape112-198" v:mID="112" v:groupContext="shape" transform="translate(344.126,-328.819)">
+			<title>Лист.112</title>
+			<path d="M0 595.28 L10.06 595.28" class="st6"/>
+		</g>
+		<g id="shape113-201" v:mID="113" v:groupContext="shape" transform="translate(360.142,-328.819)">
+			<title>Лист.113</title>
+			<path d="M0 595.28 L22.39 595.28" class="st6"/>
+		</g>
+		<g id="shape114-204" v:mID="114" v:groupContext="shape" transform="translate(367.37,-324.85)">
+			<title>Лист.114</title>
+			<ellipse cx="3.9685" cy="591.307" rx="3.9685" ry="3.9685" class="st1"/>
+		</g>
+		<g id="shape115-206" v:mID="115" v:groupContext="shape" transform="translate(272.126,-337.323)">
+			<title>Лист.115</title>
+			<desc>Task API</desc>
+			<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
+			<v:textRect cx="41.1024" cy="582.52" width="82.21" height="25.5118"/>
+			<rect x="0" y="569.764" width="82.2047" height="25.5118" class="st10"/>
+			<text x="24.93" y="585.07" class="st11" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>Task API</text>		</g>
+		<g id="shape116-209" v:mID="116" v:groupContext="shape" transform="translate(266.315,-218.126)">
+			<title>Лист.116</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape117-211" v:mID="117" v:groupContext="shape" transform="translate(237.969,-218.126)">
+			<title>Лист.117</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape118-213" v:mID="118" v:groupContext="shape" transform="translate(382.535,-218.126)">
+			<title>Лист.118</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape119-215" v:mID="119" v:groupContext="shape" transform="translate(354.189,-218.126)">
+			<title>Лист.119</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape120-217" v:mID="120" v:groupContext="shape" transform="translate(243.921,-221.102)">
+			<title>Лист.120</title>
+			<path d="M0 595.28 L22.39 595.28" class="st6"/>
+		</g>
+		<g id="shape121-220" v:mID="121" v:groupContext="shape" transform="translate(250.866,-214.583)">
+			<title>Лист.121</title>
+			<path d="M6.52 595.28 L5.67 595.22 L4.83 595.05 L4.02 594.78 L3.26 594.4 L2.55 593.93 L1.91 593.37 L1.35 592.72 L0.87
+						 592.02 L0.5 591.25 L0.22 590.44 L0.06 589.61 L0 588.76 L0.06 587.9 L0.22 587.07 L0.5 586.26 L0.87 585.5
+						 L1.35 584.79 L1.91 584.15 L2.55 583.58 L3.26 583.11 L4.02 582.73 L4.83 582.46 L5.67 582.29 L6.52 582.24"
+					class="st7"/>
+		</g>
+		<g id="shape122-223" v:mID="122" v:groupContext="shape" transform="translate(336.189,-217.134)">
+			<title>Лист.122</title>
+			<ellipse cx="3.9685" cy="591.307" rx="3.9685" ry="3.9685" class="st1"/>
+		</g>
+		<g id="shape123-225" v:mID="123" v:groupContext="shape" transform="translate(272.268,-221.102)">
+			<title>Лист.123</title>
+			<path d="M0 595.28 L63.92 595.28" class="st8"/>
+		</g>
+		<g id="shape124-230" v:mID="124" v:groupContext="shape" transform="translate(279.78,-214.583)">
+			<title>Лист.124</title>
+			<path d="M6.52 595.28 L5.67 595.22 L4.83 595.05 L4.02 594.78 L3.26 594.4 L2.55 593.93 L1.91 593.37 L1.35 592.72 L0.87
+						 592.02 L0.5 591.25 L0.22 590.44 L0.06 589.61 L0 588.76 L0.06 587.9 L0.22 587.07 L0.5 586.26 L0.87 585.5
+						 L1.35 584.79 L1.91 584.15 L2.55 583.58 L3.26 583.11 L4.02 582.73 L4.83 582.46 L5.67 582.29 L6.52 582.24"
+					class="st7"/>
+		</g>
+		<g id="shape125-233" v:mID="125" v:groupContext="shape" transform="translate(344.126,-221.102)">
+			<title>Лист.125</title>
+			<path d="M0 595.28 L10.06 595.28" class="st6"/>
+		</g>
+		<g id="shape126-236" v:mID="126" v:groupContext="shape" transform="translate(360.142,-221.102)">
+			<title>Лист.126</title>
+			<path d="M0 595.28 L22.39 595.28" class="st6"/>
+		</g>
+		<g id="shape127-239" v:mID="127" v:groupContext="shape" transform="translate(367.37,-217.134)">
+			<title>Лист.127</title>
+			<ellipse cx="3.9685" cy="591.307" rx="3.9685" ry="3.9685" class="st1"/>
+		</g>
+		<g id="shape128-241" v:mID="128" v:groupContext="shape" transform="translate(272.126,-229.606)">
+			<title>Лист.128</title>
+			<desc>Analytics / settings API</desc>
+			<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
+			<v:textRect cx="41.1024" cy="582.52" width="82.21" height="25.5118"/>
+			<rect x="0" y="569.764" width="82.2047" height="25.5118" class="st10"/>
+			<text x="8.52" y="579.97" class="st11" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>Analytics / settings <tspan
+						x="34.25" dy="1.2em" class="st4">API</tspan></text>		</g>
+		<g id="shape129-245" v:mID="129" v:groupContext="shape" transform="translate(18.7087,-424.063)">
+			<title>Лист.129</title>
+			<ellipse cx="3.9685" cy="591.307" rx="3.9685" ry="3.9685" class="st1"/>
+		</g>
+		<g id="shape130-247" v:mID="130" v:groupContext="shape" transform="translate(57.8268,-425.055)">
+			<title>Лист.130</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape131-249" v:mID="131" v:groupContext="shape" transform="translate(96.2362,-425.055)">
+			<title>Лист.131</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape132-251" v:mID="132" v:groupContext="shape" transform="translate(26.6457,-428.031)">
+			<title>Лист.132</title>
+			<path d="M0 595.28 L31.18 595.28" class="st6"/>
+		</g>
+		<g id="shape133-254" v:mID="133" v:groupContext="shape" transform="translate(63.7795,-428.031)">
+			<title>Лист.133</title>
+			<path d="M0 595.28 L32.46 595.28" class="st6"/>
+		</g>
+		<g id="shape134-257" v:mID="134" v:groupContext="shape" transform="translate(81.0709,-424.063)">
+			<title>Лист.134</title>
+			<ellipse cx="3.9685" cy="591.307" rx="3.9685" ry="3.9685" class="st1"/>
+		</g>
+		<g id="shape135-259" v:mID="135" v:groupContext="shape" transform="translate(0,-436.535)">
+			<title>Лист.135</title>
+			<desc>Таймер</desc>
+			<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
+			<v:textRect cx="34.0157" cy="579.685" width="68.04" height="31.1811"/>
+			<rect x="0" y="564.094" width="68.0315" height="31.1811" class="st10"/>
+			<text x="21.35" y="582.08" class="st12" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>Таймер</text>		</g>
+		<g id="shape136-262" v:mID="136" v:groupContext="shape" transform="translate(18.7087,-324.85)">
+			<title>Лист.136</title>
+			<ellipse cx="3.9685" cy="591.307" rx="3.9685" ry="3.9685" class="st1"/>
+		</g>
+		<g id="shape137-264" v:mID="137" v:groupContext="shape" transform="translate(67.8898,-325.843)">
+			<title>Лист.137</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape138-266" v:mID="138" v:groupContext="shape" transform="translate(96.2362,-325.843)">
+			<title>Лист.138</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape139-268" v:mID="139" v:groupContext="shape" transform="translate(26.6457,-328.819)">
+			<title>Лист.139</title>
+			<path d="M0 595.28 L41.24 595.28" class="st6"/>
+		</g>
+		<g id="shape140-271" v:mID="140" v:groupContext="shape" transform="translate(73.8425,-328.819)">
+			<title>Лист.140</title>
+			<path d="M0 595.28 L22.39 595.28" class="st6"/>
+		</g>
+		<g id="shape141-274" v:mID="141" v:groupContext="shape" transform="translate(81.0709,-324.85)">
+			<title>Лист.141</title>
+			<ellipse cx="3.9685" cy="591.307" rx="3.9685" ry="3.9685" class="st1"/>
+		</g>
+		<g id="shape142-276" v:mID="142" v:groupContext="shape" transform="translate(0,-337.323)">
+			<title>Лист.142</title>
+			<desc>Задачи</desc>
+			<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
+			<v:textRect cx="34.0157" cy="579.685" width="68.04" height="31.1811"/>
+			<rect x="0" y="564.094" width="68.0315" height="31.1811" class="st10"/>
+			<text x="22.27" y="582.08" class="st12" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>Задачи</text>		</g>
+		<g id="shape143-279" v:mID="143" v:groupContext="shape" transform="translate(18.7087,-217.134)">
+			<title>Лист.143</title>
+			<ellipse cx="3.9685" cy="591.307" rx="3.9685" ry="3.9685" class="st1"/>
+		</g>
+		<g id="shape144-281" v:mID="144" v:groupContext="shape" transform="translate(67.8898,-218.126)">
+			<title>Лист.144</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape145-283" v:mID="145" v:groupContext="shape" transform="translate(96.2362,-218.126)">
+			<title>Лист.145</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape146-285" v:mID="146" v:groupContext="shape" transform="translate(26.6457,-221.102)">
+			<title>Лист.146</title>
+			<path d="M0 595.28 L41.24 595.28" class="st6"/>
+		</g>
+		<g id="shape147-288" v:mID="147" v:groupContext="shape" transform="translate(73.8425,-221.102)">
+			<title>Лист.147</title>
+			<path d="M0 595.28 L22.39 595.28" class="st6"/>
+		</g>
+		<g id="shape148-291" v:mID="148" v:groupContext="shape" transform="translate(81.0709,-217.134)">
+			<title>Лист.148</title>
+			<ellipse cx="3.9685" cy="591.307" rx="3.9685" ry="3.9685" class="st1"/>
+		</g>
+		<g id="shape149-293" v:mID="149" v:groupContext="shape" transform="translate(0,-229.606)">
+			<title>Лист.149</title>
+			<desc>Аналитика и настройки</desc>
+			<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
+			<v:textRect cx="34.0157" cy="579.685" width="68.04" height="31.1811"/>
+			<rect x="0" y="564.094" width="68.0315" height="31.1811" class="st10"/>
+			<text x="12.33" y="577.28" class="st12" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>Аналитика и <tspan
+						x="16.35" dy="1.2em" class="st4">настройки</tspan></text>		</g>
+		<g id="shape150-297" v:mID="150" v:groupContext="shape" transform="translate(580.961,-425.055)">
+			<title>Лист.150</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape151-299" v:mID="151" v:groupContext="shape" transform="translate(620.787,-425.055)">
+			<title>Лист.151</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape152-301" v:mID="152" v:groupContext="shape" transform="translate(586.913,-428.031)">
+			<title>Лист.152</title>
+			<path d="M0 595.28 L33.87 595.28" class="st6"/>
+		</g>
+		<g id="shape153-304" v:mID="153" v:groupContext="shape" transform="translate(594.425,-421.512)">
+			<title>Лист.153</title>
+			<path d="M6.52 595.28 L5.67 595.22 L4.83 595.05 L4.02 594.78 L3.26 594.4 L2.55 593.93 L1.91 593.37 L1.35 592.72 L0.87
+						 592.02 L0.5 591.25 L0.22 590.44 L0.06 589.61 L0 588.76 L0.06 587.9 L0.22 587.07 L0.5 586.26 L0.87 585.5
+						 L1.35 584.79 L1.91 584.15 L2.55 583.58 L3.26 583.11 L4.02 582.73 L4.83 582.46 L5.67 582.29 L6.52 582.24"
+					class="st7"/>
+		</g>
+		<g id="shape154-307" v:mID="154" v:groupContext="shape" transform="translate(622.772,-421.512)">
+			<title>Лист.154</title>
+			<path d="M6.52 595.28 L5.67 595.22 L4.83 595.05 L4.02 594.78 L3.26 594.4 L2.55 593.93 L1.91 593.37 L1.35 592.72 L0.87
+						 592.02 L0.5 591.25 L0.22 590.44 L0.06 589.61 L0 588.76 L0.06 587.9 L0.22 587.07 L0.5 586.26 L0.87 585.5
+						 L1.35 584.79 L1.91 584.15 L2.55 583.58 L3.26 583.11 L4.02 582.73 L4.83 582.46 L5.67 582.29 L6.52 582.24"
+					class="st7"/>
+		</g>
+		<g id="shape155-310" v:mID="155" v:groupContext="shape" transform="translate(684.85,-424.063)">
+			<title>Лист.155</title>
+			<ellipse cx="3.9685" cy="591.307" rx="3.9685" ry="3.9685" class="st1"/>
+		</g>
+		<g id="shape156-312" v:mID="156" v:groupContext="shape" transform="translate(626.74,-428.031)">
+			<title>Лист.156</title>
+			<path d="M0 595.28 L58.11 595.28" class="st8"/>
+		</g>
+		<g id="shape157-317" v:mID="157" v:groupContext="shape" transform="translate(702.85,-425.055)">
+			<title>Лист.157</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape158-319" v:mID="158" v:groupContext="shape" transform="translate(692.787,-428.031)">
+			<title>Лист.158</title>
+			<path d="M0 595.28 L10.06 595.28" class="st6"/>
+		</g>
+		<g id="shape159-322" v:mID="159" v:groupContext="shape" transform="translate(629.291,-436.535)">
+			<title>Лист.159</title>
+			<desc>JSON</desc>
+			<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
+			<v:textRect cx="28.3465" cy="585.354" width="56.7" height="19.8425"/>
+			<rect x="0" y="575.433" width="56.6929" height="19.8425" class="st10"/>
+			<text x="18.19" y="587.9" class="st11" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>JSON</text>		</g>
+		<g id="shape160-325" v:mID="160" v:groupContext="shape" transform="translate(762.378,-402.378)">
+			<title>Лист.160</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape161-327" v:mID="161" v:groupContext="shape" transform="translate(1360.63,192.756) rotate(90)">
+			<title>Лист.161</title>
+			<path d="M0 595.28 L181.42 595.28" class="st7"/>
+		</g>
+		<g id="shape162-330" v:mID="162" v:groupContext="shape" transform="translate(580.961,-325.843)">
+			<title>Лист.162</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape163-332" v:mID="163" v:groupContext="shape" transform="translate(609.307,-325.843)">
+			<title>Лист.163</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape164-334" v:mID="164" v:groupContext="shape" transform="translate(586.913,-328.819)">
+			<title>Лист.164</title>
+			<path d="M0 595.28 L22.39 595.28" class="st6"/>
+		</g>
+		<g id="shape165-337" v:mID="165" v:groupContext="shape" transform="translate(594.425,-322.299)">
+			<title>Лист.165</title>
+			<path d="M6.52 595.28 L5.67 595.22 L4.83 595.05 L4.02 594.78 L3.26 594.4 L2.55 593.93 L1.91 593.37 L1.35 592.72 L0.87
+						 592.02 L0.5 591.25 L0.22 590.44 L0.06 589.61 L0 588.76 L0.06 587.9 L0.22 587.07 L0.5 586.26 L0.87 585.5
+						 L1.35 584.79 L1.91 584.15 L2.55 583.58 L3.26 583.11 L4.02 582.73 L4.83 582.46 L5.67 582.29 L6.52 582.24"
+					class="st7"/>
+		</g>
+		<g id="shape166-340" v:mID="166" v:groupContext="shape" transform="translate(622.772,-322.299)">
+			<title>Лист.166</title>
+			<path d="M6.52 595.28 L5.67 595.22 L4.83 595.05 L4.02 594.78 L3.26 594.4 L2.55 593.93 L1.91 593.37 L1.35 592.72 L0.87
+						 592.02 L0.5 591.25 L0.22 590.44 L0.06 589.61 L0 588.76 L0.06 587.9 L0.22 587.07 L0.5 586.26 L0.87 585.5
+						 L1.35 584.79 L1.91 584.15 L2.55 583.58 L3.26 583.11 L4.02 582.73 L4.83 582.46 L5.67 582.29 L6.52 582.24"
+					class="st7"/>
+		</g>
+		<g id="shape167-343" v:mID="167" v:groupContext="shape" transform="translate(761.386,-324.85)">
+			<title>Лист.167</title>
+			<ellipse cx="3.9685" cy="591.307" rx="3.9685" ry="3.9685" class="st1"/>
+		</g>
+		<g id="shape168-345" v:mID="168" v:groupContext="shape" transform="translate(615.26,-328.819)">
+			<title>Лист.168</title>
+			<path d="M0 595.28 L146.13 595.28" class="st8"/>
+		</g>
+		<g id="shape169-350" v:mID="169" v:groupContext="shape" transform="translate(629.291,-337.323)">
+			<title>Лист.169</title>
+			<desc>JSON</desc>
+			<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
+			<v:textRect cx="66.6142" cy="585.354" width="133.23" height="19.8425"/>
+			<rect x="0" y="575.433" width="133.228" height="19.8425" class="st10"/>
+			<text x="56.46" y="587.9" class="st11" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>JSON</text>		</g>
+		<g id="shape170-353" v:mID="170" v:groupContext="shape" transform="translate(580.961,-218.126)">
+			<title>Лист.170</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape171-355" v:mID="171" v:groupContext="shape" transform="translate(609.307,-218.126)">
+			<title>Лист.171</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape172-357" v:mID="172" v:groupContext="shape" transform="translate(586.913,-221.102)">
+			<title>Лист.172</title>
+			<path d="M0 595.28 L22.39 595.28" class="st6"/>
+		</g>
+		<g id="shape173-360" v:mID="173" v:groupContext="shape" transform="translate(594.425,-214.583)">
+			<title>Лист.173</title>
+			<path d="M6.52 595.28 L5.67 595.22 L4.83 595.05 L4.02 594.78 L3.26 594.4 L2.55 593.93 L1.91 593.37 L1.35 592.72 L0.87
+						 592.02 L0.5 591.25 L0.22 590.44 L0.06 589.61 L0 588.76 L0.06 587.9 L0.22 587.07 L0.5 586.26 L0.87 585.5
+						 L1.35 584.79 L1.91 584.15 L2.55 583.58 L3.26 583.11 L4.02 582.73 L4.83 582.46 L5.67 582.29 L6.52 582.24"
+					class="st7"/>
+		</g>
+		<g id="shape174-363" v:mID="174" v:groupContext="shape" transform="translate(622.772,-214.583)">
+			<title>Лист.174</title>
+			<path d="M6.52 595.28 L5.67 595.22 L4.83 595.05 L4.02 594.78 L3.26 594.4 L2.55 593.93 L1.91 593.37 L1.35 592.72 L0.87
+						 592.02 L0.5 591.25 L0.22 590.44 L0.06 589.61 L0 588.76 L0.06 587.9 L0.22 587.07 L0.5 586.26 L0.87 585.5
+						 L1.35 584.79 L1.91 584.15 L2.55 583.58 L3.26 583.11 L4.02 582.73 L4.83 582.46 L5.67 582.29 L6.52 582.24"
+					class="st7"/>
+		</g>
+		<g id="shape175-366" v:mID="175" v:groupContext="shape" transform="translate(761.386,-217.134)">
+			<title>Лист.175</title>
+			<ellipse cx="3.9685" cy="591.307" rx="3.9685" ry="3.9685" class="st1"/>
+		</g>
+		<g id="shape176-368" v:mID="176" v:groupContext="shape" transform="translate(615.26,-221.102)">
+			<title>Лист.176</title>
+			<path d="M0 595.28 L146.13 595.28" class="st8"/>
+		</g>
+		<g id="shape177-373" v:mID="177" v:groupContext="shape" transform="translate(629.291,-229.606)">
+			<title>Лист.177</title>
+			<desc>JSON</desc>
+			<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
+			<v:textRect cx="66.6142" cy="585.354" width="133.23" height="19.8425"/>
+			<rect x="0" y="575.433" width="133.228" height="19.8425" class="st10"/>
+			<text x="56.46" y="587.9" class="st11" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>JSON</text>		</g>
+		<g id="shape178-376" v:mID="178" v:groupContext="shape" transform="translate(481.748,-186.945)">
+			<title>Лист.178</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape179-378" v:mID="179" v:groupContext="shape" transform="translate(481.748,-107.575)">
+			<title>Лист.179</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape180-380" v:mID="180" v:groupContext="shape" transform="translate(480.756,-129.26)">
+			<title>Лист.180</title>
+			<ellipse cx="3.9685" cy="591.307" rx="3.9685" ry="3.9685" class="st1"/>
+		</g>
+		<g id="shape181-382" v:mID="181" v:groupContext="shape" transform="translate(478.205,-170.079)">
+			<title>Лист.181</title>
+			<path d="M0 595.28 L0.06 594.42 L0.22 593.59 L0.5 592.78 L0.87 592.02 L1.35 591.31 L1.91 590.67 L2.55 590.1 L3.26 589.63
+						 L4.02 589.25 L4.83 588.98 L5.67 588.81 L6.52 588.76 L7.37 588.81 L8.21 588.98 L9.01 589.25 L9.78 589.63
+						 L10.49 590.1 L11.13 590.67 L11.69 591.31 L12.17 592.02 L12.54 592.78 L12.82 593.59 L12.98 594.42 L13.04
+						 595.28" class="st7"/>
+		</g>
+		<g id="shape182-385" v:mID="182" v:groupContext="shape" transform="translate(1080,408.331) rotate(90)">
+			<title>Лист.182</title>
+			<path d="M0 595.28 L49.75 595.28" class="st8"/>
+		</g>
+		<g id="shape183-390" v:mID="183" v:groupContext="shape" transform="translate(1080,466.016) rotate(90)">
+			<title>Лист.183</title>
+			<path d="M0 595.28 L15.73 595.28" class="st6"/>
+		</g>
+		<g id="shape184-393" v:mID="184" v:groupContext="shape" transform="translate(496.063,-147.402)">
+			<title>Лист.184</title>
+			<desc>IStorage</desc>
+			<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
+			<v:textRect cx="49.6063" cy="583.937" width="99.22" height="22.6772"/>
+			<rect x="0" y="572.598" width="99.2126" height="22.6772" class="st10"/>
+			<text x="3.4" y="586.49" class="st11" v:langID="1049"><v:paragraph/><v:tabList/>IStorage</text>		</g>
+		<g id="shape185-396" v:mID="185" v:groupContext="shape" transform="translate(580.961,-82.063)">
+			<title>Лист.185</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape186-398" v:mID="186" v:groupContext="shape" transform="translate(609.307,-82.063)">
+			<title>Лист.186</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape187-400" v:mID="187" v:groupContext="shape" transform="translate(586.913,-85.0394)">
+			<title>Лист.187</title>
+			<path d="M0 595.28 L22.39 595.28" class="st6"/>
+		</g>
+		<g id="shape188-403" v:mID="188" v:groupContext="shape" transform="translate(594.425,-78.5197)">
+			<title>Лист.188</title>
+			<path d="M6.52 595.28 L5.67 595.22 L4.83 595.05 L4.02 594.78 L3.26 594.4 L2.55 593.93 L1.91 593.37 L1.35 592.72 L0.87
+						 592.02 L0.5 591.25 L0.22 590.44 L0.06 589.61 L0 588.76 L0.06 587.9 L0.22 587.07 L0.5 586.26 L0.87 585.5
+						 L1.35 584.79 L1.91 584.15 L2.55 583.58 L3.26 583.11 L4.02 582.73 L4.83 582.46 L5.67 582.29 L6.52 582.24"
+					class="st7"/>
+		</g>
+		<g id="shape189-406" v:mID="189" v:groupContext="shape" transform="translate(622.772,-78.5197)">
+			<title>Лист.189</title>
+			<path d="M6.52 595.28 L5.67 595.22 L4.83 595.05 L4.02 594.78 L3.26 594.4 L2.55 593.93 L1.91 593.37 L1.35 592.72 L0.87
+						 592.02 L0.5 591.25 L0.22 590.44 L0.06 589.61 L0 588.76 L0.06 587.9 L0.22 587.07 L0.5 586.26 L0.87 585.5
+						 L1.35 584.79 L1.91 584.15 L2.55 583.58 L3.26 583.11 L4.02 582.73 L4.83 582.46 L5.67 582.29 L6.52 582.24"
+					class="st7"/>
+		</g>
+		<g id="shape190-409" v:mID="190" v:groupContext="shape" transform="translate(684.85,-81.0709)">
+			<title>Лист.190</title>
+			<ellipse cx="3.9685" cy="591.307" rx="3.9685" ry="3.9685" class="st1"/>
+		</g>
+		<g id="shape191-411" v:mID="191" v:groupContext="shape" transform="translate(615.26,-85.0394)">
+			<title>Лист.191</title>
+			<path d="M0 595.28 L69.59 595.28" class="st8"/>
+		</g>
+		<g id="shape192-416" v:mID="192" v:groupContext="shape" transform="translate(702.85,-82.063)">
+			<title>Лист.192</title>
+			<rect x="0" y="589.323" width="5.95276" height="5.95276" class="st1"/>
+		</g>
+		<g id="shape193-418" v:mID="193" v:groupContext="shape" transform="translate(692.787,-85.0394)">
+			<title>Лист.193</title>
+			<path d="M0 595.28 L10.06 595.28" class="st6"/>
+		</g>
+		<g id="shape194-421" v:mID="194" v:groupContext="shape" transform="translate(629.291,-93.5433)">
+			<title>Лист.194</title>
+			<desc>Windows API</desc>
+			<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
+			<v:textRect cx="28.3465" cy="585.354" width="56.7" height="19.8425"/>
+			<rect x="0" y="575.433" width="56.6929" height="19.8425" class="st10"/>
+			<text x="4.15" y="587.9" class="st11" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>Windows API</text>		</g>
+	</g>
+</svg>

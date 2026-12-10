@@ -1,37 +1,23 @@
-# Шаблон для лабораторной работы
+# Pomodoro-таймер с аналитикой
 
-## Назначение
+Настольное C++20-приложение для работы по технике Pomodoro. Проект поддерживает фокус-сессии, локальные задачи, журнал завершённых и прерванных сессий, аналитику и экспорт CSV.
 
-Этот шаблон предназначен для начала второй лабораторной работы по дисциплине «Жизненный цикл разработки программного обеспечения».
+Ветка `static-modeling` создана от `system-requirements`. Она содержит CMake-прототип и статические UML-модели: классов, компонентов и развёртывания.
 
-Каталог `lab2/` содержит базовую структуру C++-проекта и CMake presets. В него добавляются исходный код, заголовочные файлы, тесты и основной `CMakeLists.txt` разрабатываемого приложения.
+| Материал | Назначение |
+|---|---|
+| [C++20/CMake-проект](src/README.md) | Сборка, тесты и демонстрационный запуск |
+| [Статическая структура](diagrams/static_modeling/README.md) | Диаграммы классов, компонентов и развёртывания |
+| [SRS](srs/srs.md) | Согласованные требования |
+| [SDD](sdd/sdd.md) | Описание архитектуры и статических представлений |
+| [Представления дизайна](sdd/view.md) | V13–V15 с пояснениями UML-моделей |
+| [ADR](adr/adr.md) | Проектные решения, включая ADR-0005 |
 
-## Структура шаблона
+Сборка в Windows:
 
-```text
-lab2/
-├── CMakePresets.json
-├── src/       # исходные файлы
-├── include/   # заголовочные файлы
-└── tests/     # автоматические тесты
-```
-
-Пустые каталоги сохранены в Git с помощью файлов `.gitkeep`.
-
-## CMake presets
-
-`lab2/CMakePresets.json` содержит общий скрытый preset `Common` и presets для двух платформ:
-
-- Linux: `build` и `debug` с генератором Unix Makefiles;
-- Windows: `windows-build` и `windows-debug` с генератором Ninja.
-
-Во всех presets включены создание `compile_commands.json` и тесты через `BUILD_TESTING=ON`.
-
-После добавления `CMakeLists.txt` проект можно будет собрать в Linux командами:
-
-```bash
-cd lab2
-cmake --preset build
-cmake --build --preset build
-ctest --test-dir build/build --output-on-failure
+```powershell
+cd src
+cmake --preset windows-debug
+cmake --build build/windows-debug
+ctest --test-dir build/windows-debug --output-on-failure
 ```

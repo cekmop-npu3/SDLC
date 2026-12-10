@@ -1,0 +1,34 @@
+@startuml
+node "ПК пользователя\n<<device>>" {
+  node "WinAPI / C++20 runtime\n<<executionEnvironment>>" {
+    artifact "pomodoro.exe" {
+      [Главное окно]
+      [Таймер]
+      [Задачи]
+      [Аналитика]
+    }
+  }
+}
+node "Локальная файловая система\n<<node>>" {
+  node "Каталог данных пользователя\n<<executionEnvironment>>" {
+    artifact "pomodoro-core.dll" {
+      [Timer]
+      [Tasks]
+      [Journal]
+      [Analytics]
+    }
+    artifact "CMake build" {
+      [Сборка и тесты]
+    }
+  }
+  folder "bin" { artifact "pomodoro.exe" }
+  folder "config" { artifact "settings.json" }
+  folder "data" { artifact "tasks.json\nsessions.json" }
+}
+cloud "Windows Notification Center\n<<external>>" as notifications
+
+"pomodoro.exe" --> "pomodoro-core.dll" : local call
+"pomodoro-core.dll" --> "settings.json" : JSON
+"pomodoro-core.dll" --> "tasks.json\nsessions.json" : JSON
+"pomodoro-core.dll" --> notifications : Windows API
+@enduml

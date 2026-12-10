@@ -1,0 +1,5 @@
+# CMake build outputs
+src/build/
+
+# Locally generated data from the CLI demonstration
+pomodoro-data/

@@ -1,0 +1,25 @@
+@startuml
+skinparam componentStyle rectangle
+package "Клиентская часть WinAPI" {
+  [MainWindow]
+  [TaskView]
+  [AnalyticsView\nSettingsView] as AnalyticsView
+}
+package "Локальное ядро C++20" {
+  [TimerController]
+  [TaskService]
+  [SessionJournal\nAnalyticsService] as AnalyticsService
+  [JsonRepository\nCsvExporter] as JsonRepository
+}
+database "Локальные JSON-файлы" as JSON
+cloud "Windows Notification Center" as Notify
+
+[MainWindow] --> [TimerController] : WinAPI commands
+[TaskView] --> [TaskService] : Task API
+[AnalyticsView] --> [AnalyticsService] : Analytics / settings API
+[TimerController] --> [JsonRepository] : IStorage
+[TaskService] --> [JsonRepository] : JSON
+[AnalyticsService] --> [JsonRepository] : JSON
+[TimerController] --> Notify : Windows API
+[JsonRepository] --> JSON : JSON
+@enduml
