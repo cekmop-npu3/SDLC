@@ -3,7 +3,7 @@
 <!-- Создано Microsoft Visio, экспорт SVG class.svg А — Классы -->
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events"
 		xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="23.3858in" height="11.811in"
-		viewBox="0 0 1683.78 850.394" xml:space="preserve" color-interpolation-filters="sRGB" class="st13">
+		viewBox="0 0 1683.78 850.394" xml:space="preserve" color-interpolation-filters="sRGB" class="st14">
 	<v:documentProperties v:langID="1033" v:viewMarkup="false">
 		<v:userDefs>
 			<v:ud v:nameU="msvNoAutoConnect" v:val="VT0(0):26"/>
@@ -16,17 +16,18 @@
 	<![CDATA[
 		.st1 {fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.65}
 		.st2 {fill:#000000;font-family:Times New Roman;font-size:1.00001em}
-		.st3 {fill:#000000;font-family:Times New Roman;font-size:0.75em}
-		.st4 {font-size:1em}
-		.st5 {marker-end:url(#mrkr12-260);stroke:#000000;stroke-dasharray:4.55,3.25;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.65}
-		.st6 {fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.20504731861199}
-		.st7 {marker-end:url(#mrkr14-326);stroke:#000000;stroke-dasharray:4.55,3.25;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.65}
-		.st8 {fill:none}
-		.st9 {stroke:#000000;stroke-dasharray:4.55,3.25;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.65}
-		.st10 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.65}
-		.st11 {fill:#000000;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.65}
-		.st12 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
-		.st13 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+		.st3 {fill:#000000;font-family:Calibri;font-size:0.833336em}
+		.st4 {fill:#000000;font-family:Times New Roman;font-size:0.75em}
+		.st5 {font-size:1em}
+		.st6 {marker-end:url(#mrkr12-236);stroke:#000000;stroke-dasharray:4.55,3.25;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.65}
+		.st7 {fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.20504731861199}
+		.st8 {marker-end:url(#mrkr14-302);stroke:#000000;stroke-dasharray:4.55,3.25;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.65}
+		.st9 {fill:none}
+		.st10 {stroke:#000000;stroke-dasharray:4.55,3.25;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.65}
+		.st11 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.65}
+		.st12 {fill:#000000;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.65}
+		.st13 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st14 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
 	]]>
 	</style>
 
@@ -34,14 +35,14 @@
 		<g id="lend12">
 			<path d="M 3 1 L 0 0 L 3 -1 " style="stroke-linecap:round;stroke-linejoin:round;fill:none"/>
 		</g>
-		<marker id="mrkr12-260" class="st6" v:arrowType="12" v:arrowSize="2" orient="auto" markerUnits="strokeWidth"
+		<marker id="mrkr12-236" class="st7" v:arrowType="12" v:arrowSize="2" orient="auto" markerUnits="strokeWidth"
 				overflow="visible">
 			<use xlink:href="#lend12" transform="scale(-4.8769230769231,-4.8769230769231) "/>
 		</marker>
 		<g id="lend14">
 			<path d="M 3 -1 L 0 0 L 3 1 L 3 -1 " style="stroke-linecap:round;stroke-linejoin:round;fill:none"/>
 		</g>
-		<marker id="mrkr14-326" class="st6" v:arrowType="14" v:arrowSize="2" v:setback="14.6308" refX="-14.630769230769"
+		<marker id="mrkr14-302" class="st7" v:arrowType="14" v:arrowSize="2" v:setback="14.6308" refX="-14.630769230769"
 				orient="auto" markerUnits="strokeWidth" overflow="visible">
 			<use xlink:href="#lend14" transform="scale(-4.8769230769231,-4.8769230769231) "/>
 		</marker>
@@ -65,30 +66,28 @@
 				<text x="74.53" y="844.19" class="st2" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/><v:newlineChar/>&#60;&#60;boundary&#62;&#62; MainWindow</text>			</g>
 			<g id="shape3-5" v:mID="3" v:groupContext="shape" transform="translate(0,-31.1811)">
 				<title>Прямоугольник.38</title>
-				<desc>- timer : TimerController - tasks : TaskService</desc>
+				<desc>- timer : TimerController</desc>
 				<v:userDefs>
 					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
 				</v:userDefs>
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="127.559" cy="840.472" width="255.12" height="19.8425"/>
 				<rect x="0" y="830.551" width="255.118" height="19.8425" class="st1"/>
-				<text x="30.4" y="849.77" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>- timer : TimerController<tspan
-							x="3.4" dy="1.2em" class="st4">-</tspan> tasks : TaskService</text>			</g>
-			<g id="shape4-9" v:mID="4" v:groupContext="shape">
+				<text x="3.4" y="843.47" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>- timer : TimerController</text>			</g>
+			<g id="shape4-8" v:mID="4" v:groupContext="shape">
 				<title>Прямоугольник.38.4</title>
-				<desc>+ showTimer() : void + showAnalytics() : void</desc>
+				<desc>+ render() : void</desc>
 				<v:userDefs>
 					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
 				</v:userDefs>
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="127.559" cy="834.803" width="255.12" height="31.1811"/>
 				<rect x="0" y="819.213" width="255.118" height="31.1811" class="st1"/>
-				<text x="30.4" y="844.1" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>+ showTimer() : void<tspan
-							x="3.4" dy="1.2em" class="st4">+ showAnalytics() : void</tspan></text>			</g>
+				<text x="3.4" y="837.8" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>+ render() : void</text>			</g>
 		</g>
-		<g id="group9-13" transform="translate(317.48,-720)" v:mID="9" v:groupContext="group">
+		<g id="group9-11" transform="translate(317.48,-720)" v:mID="9" v:groupContext="group">
 			<title>AuthController</title>
-			<g id="shape6-14" v:mID="6" v:groupContext="shape" transform="translate(0,-51.0236)">
+			<g id="shape6-12" v:mID="6" v:groupContext="shape" transform="translate(0,-51.0236)">
 				<title>Прямоугольник.37</title>
 				<desc>TaskController</desc>
 				<v:userDefs>
@@ -98,7 +97,7 @@
 				<v:textRect cx="120.472" cy="839.055" width="240.95" height="22.6772"/>
 				<rect x="0" y="827.717" width="240.945" height="22.6772" class="st1"/>
 				<text x="102.15" y="849.86" class="st2" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/><v:newlineChar/>TaskController</text>			</g>
-			<g id="shape7-17" v:mID="7" v:groupContext="shape" transform="translate(0,-31.1811)">
+			<g id="shape7-15" v:mID="7" v:groupContext="shape" transform="translate(0,-31.1811)">
 				<title>Прямоугольник.38</title>
 				<desc>- tasks : TaskService</desc>
 				<v:userDefs>
@@ -107,22 +106,21 @@
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="120.472" cy="840.472" width="240.95" height="19.8425"/>
 				<rect x="0" y="830.551" width="240.945" height="19.8425" class="st1"/>
-				<text x="30.4" y="855.17" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>- tasks : TaskService</text>			</g>
-			<g id="shape8-20" v:mID="8" v:groupContext="shape">
+				<text x="3.4" y="843.47" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>- tasks : TaskService</text>			</g>
+			<g id="shape8-18" v:mID="8" v:groupContext="shape">
 				<title>Прямоугольник.38.8</title>
-				<desc>+ create(title : String) : Task + setActive(id : int) : void</desc>
+				<desc>+ setActive() : void</desc>
 				<v:userDefs>
 					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
 				</v:userDefs>
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="120.472" cy="834.803" width="240.95" height="31.1811"/>
 				<rect x="0" y="819.213" width="240.945" height="31.1811" class="st1"/>
-				<text x="30.4" y="844.1" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>+ create(title : String) : Task<tspan
-							x="3.4" dy="1.2em" class="st4">+ setActive(id : int) : void</tspan></text>			</g>
+				<text x="3.4" y="837.8" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>+ setActive() : void</text>			</g>
 		</g>
-		<g id="group13-24" transform="translate(600.945,-708.661)" v:mID="13" v:groupContext="group">
+		<g id="group13-21" transform="translate(600.945,-708.661)" v:mID="13" v:groupContext="group">
 			<title>NotificationController</title>
-			<g id="shape10-25" v:mID="10" v:groupContext="shape" transform="translate(-7.99361E-14,-62.3622)">
+			<g id="shape10-22" v:mID="10" v:groupContext="shape" transform="translate(-7.99361E-14,-62.3622)">
 				<title>Прямоугольник.37</title>
 				<desc>AnalyticsController</desc>
 				<v:userDefs>
@@ -132,7 +130,7 @@
 				<v:textRect cx="120.472" cy="839.055" width="240.95" height="22.6772"/>
 				<rect x="0" y="827.717" width="240.945" height="22.6772" class="st1"/>
 				<text x="90.81" y="849.86" class="st2" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/><v:newlineChar/>AnalyticsController</text>			</g>
-			<g id="shape11-28" v:mID="11" v:groupContext="shape" transform="translate(-7.99361E-14,-42.5197)">
+			<g id="shape11-25" v:mID="11" v:groupContext="shape" transform="translate(-7.99361E-14,-42.5197)">
 				<title>Прямоугольник.38</title>
 				<desc>- analytics : AnalyticsService</desc>
 				<v:userDefs>
@@ -141,22 +139,21 @@
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="120.472" cy="840.472" width="240.95" height="19.8425"/>
 				<rect x="0" y="830.551" width="240.945" height="19.8425" class="st1"/>
-				<text x="30.4" y="855.17" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>- analytics : AnalyticsService</text>			</g>
-			<g id="shape12-31" v:mID="12" v:groupContext="shape">
+				<text x="3.4" y="843.47" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>- analytics : AnalyticsService</text>			</g>
+			<g id="shape12-28" v:mID="12" v:groupContext="shape">
 				<title>Прямоугольник.38.12</title>
-				<desc>+ getSummary() : AnalyticsSummary + exportCsv() : void</desc>
+				<desc>+ showSummary() : void</desc>
 				<v:userDefs>
 					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
 				</v:userDefs>
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="120.472" cy="829.134" width="240.95" height="42.5197"/>
 				<rect x="0" y="807.874" width="240.945" height="42.5197" class="st1"/>
-				<text x="30.4" y="838.43" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>+ getSummary() : AnalyticsSummary<tspan
-							x="3.4" dy="1.2em" class="st4">+ exportCsv() : void</tspan></text>			</g>
+				<text x="3.4" y="832.13" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>+ showSummary() : void</text>			</g>
 		</g>
-		<g id="group17-35" transform="translate(1167.87,-708.661)" v:mID="17" v:groupContext="group">
+		<g id="group17-31" transform="translate(1167.87,-708.661)" v:mID="17" v:groupContext="group">
 			<title>RatesController</title>
-			<g id="shape14-36" v:mID="14" v:groupContext="shape" transform="translate(0,-62.3622)">
+			<g id="shape14-32" v:mID="14" v:groupContext="shape" transform="translate(0,-62.3622)">
 				<title>Прямоугольник.37</title>
 				<desc>SettingsController</desc>
 				<v:userDefs>
@@ -166,7 +163,7 @@
 				<v:textRect cx="120.472" cy="839.055" width="240.95" height="22.6772"/>
 				<rect x="0" y="827.717" width="240.945" height="22.6772" class="st1"/>
 				<text x="94.47" y="849.86" class="st2" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/><v:newlineChar/>SettingsController</text>			</g>
-			<g id="shape15-39" v:mID="15" v:groupContext="shape" transform="translate(0,-31.1811)">
+			<g id="shape15-35" v:mID="15" v:groupContext="shape" transform="translate(0,-31.1811)">
 				<title>Прямоугольник.38</title>
 				<desc>- settings : SettingsService</desc>
 				<v:userDefs>
@@ -175,22 +172,21 @@
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="120.472" cy="834.803" width="240.95" height="31.1811"/>
 				<rect x="0" y="819.213" width="240.945" height="31.1811" class="st1"/>
-				<text x="30.4" y="849.5" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>- settings : SettingsService</text>			</g>
-			<g id="shape16-42" v:mID="16" v:groupContext="shape">
+				<text x="3.4" y="837.8" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>- settings : SettingsService</text>			</g>
+			<g id="shape16-38" v:mID="16" v:groupContext="shape">
 				<title>Прямоугольник.38.16</title>
-				<desc>+ load() : Settings + save(data : Settings) : void</desc>
+				<desc>+ save() : void</desc>
 				<v:userDefs>
 					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
 				</v:userDefs>
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="120.472" cy="834.803" width="240.95" height="31.1811"/>
 				<rect x="0" y="819.213" width="240.945" height="31.1811" class="st1"/>
-				<text x="30.4" y="844.1" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>+ load() : Settings<tspan
-							x="3.4" dy="1.2em" class="st4">+ save(data : Settings) : void</tspan></text>			</g>
+				<text x="3.4" y="837.8" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>+ save() : void</text>			</g>
 		</g>
-		<g id="group21-46" transform="translate(1451.34,-720)" v:mID="21" v:groupContext="group">
+		<g id="group21-41" transform="translate(1451.34,-720)" v:mID="21" v:groupContext="group">
 			<title>HistoryService</title>
-			<g id="shape18-47" v:mID="18" v:groupContext="shape" transform="translate(-2.07834E-13,-51.0236)">
+			<g id="shape18-42" v:mID="18" v:groupContext="shape" transform="translate(-2.07834E-13,-51.0236)">
 				<title>Прямоугольник.37</title>
 				<desc>AnalyticsService</desc>
 				<v:userDefs>
@@ -200,7 +196,7 @@
 				<v:textRect cx="110.551" cy="839.055" width="221.11" height="22.6772"/>
 				<rect x="0" y="827.717" width="221.102" height="22.6772" class="st1"/>
 				<text x="87.56" y="849.86" class="st2" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/><v:newlineChar/>AnalyticsService</text>			</g>
-			<g id="shape19-50" v:mID="19" v:groupContext="shape" transform="translate(-2.07834E-13,-19.8425)">
+			<g id="shape19-45" v:mID="19" v:groupContext="shape" transform="translate(-2.07834E-13,-19.8425)">
 				<title>Прямоугольник.38</title>
 				<desc>- journal : SessionJournal</desc>
 				<v:userDefs>
@@ -209,21 +205,21 @@
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="110.551" cy="834.803" width="221.11" height="31.1811"/>
 				<rect x="0" y="819.213" width="221.102" height="31.1811" class="st1"/>
-				<text x="30.4" y="849.5" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>- journal : SessionJournal</text>			</g>
-			<g id="shape20-53" v:mID="20" v:groupContext="shape">
+				<text x="3.4" y="837.8" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>- journal : SessionJournal</text>			</g>
+			<g id="shape20-48" v:mID="20" v:groupContext="shape">
 				<title>Прямоугольник.38.20</title>
-				<desc>+ summarize(filter : Filter) : AnalyticsSummary</desc>
+				<desc>+ summarize() : AnalyticsSummary</desc>
 				<v:userDefs>
 					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
 				</v:userDefs>
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="110.551" cy="840.472" width="221.11" height="19.8425"/>
 				<rect x="0" y="830.551" width="221.102" height="19.8425" class="st1"/>
-				<text x="30.4" y="855.17" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>+ summarize(filter : Filter) : AnalyticsSummary</text>			</g>
+				<text x="3.4" y="843.47" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>+ summarize() : AnalyticsSummary</text>			</g>
 		</g>
-		<g id="group25-56" transform="translate(34.0157,-555.591)" v:mID="25" v:groupContext="group">
+		<g id="group25-51" transform="translate(34.0157,-555.591)" v:mID="25" v:groupContext="group">
 			<title>ConverterService</title>
-			<g id="shape22-57" v:mID="22" v:groupContext="shape" transform="translate(0,-62.3622)">
+			<g id="shape22-52" v:mID="22" v:groupContext="shape" transform="translate(0,-62.3622)">
 				<title>Прямоугольник.37</title>
 				<desc>&#60;&#60;control&#62;&#62; TimerController</desc>
 				<v:userDefs>
@@ -233,32 +229,30 @@
 				<v:textRect cx="127.559" cy="833.386" width="255.12" height="34.0157"/>
 				<rect x="0" y="816.378" width="255.118" height="34.0157" class="st1"/>
 				<text x="74.21" y="844.19" class="st2" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/><v:newlineChar/>&#60;&#60;control&#62;&#62; TimerController</text>			</g>
-			<g id="shape23-60" v:mID="23" v:groupContext="shape" transform="translate(0,-42.5197)">
+			<g id="shape23-55" v:mID="23" v:groupContext="shape" transform="translate(0,-42.5197)">
 				<title>Прямоугольник.38</title>
-				<desc>- settings : Settings - state : TimerState</desc>
+				<desc>- state : TimerState</desc>
 				<v:userDefs>
 					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
 				</v:userDefs>
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="127.559" cy="840.472" width="255.12" height="19.8425"/>
 				<rect x="0" y="830.551" width="255.118" height="19.8425" class="st1"/>
-				<text x="30.4" y="849.77" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>- settings : Settings<tspan
-							x="3.4" dy="1.2em" class="st4">-</tspan> state : TimerState</text>			</g>
-			<g id="shape24-64" v:mID="24" v:groupContext="shape">
+				<text x="3.4" y="843.47" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>- state : TimerState</text>			</g>
+			<g id="shape24-58" v:mID="24" v:groupContext="shape">
 				<title>Прямоугольник.38.24</title>
-				<desc>+ start(taskId : int) : bool + pause() : bool + finishCurrent...</desc>
+				<desc>+ start() : bool</desc>
 				<v:userDefs>
 					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
 				</v:userDefs>
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="127.559" cy="829.134" width="255.12" height="42.5197"/>
 				<rect x="0" y="807.874" width="255.118" height="42.5197" class="st1"/>
-				<text x="30.4" y="833.03" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>+ start(taskId : int) : bool<tspan
-							x="3.4" dy="1.2em" class="st4">+ pause() : bool</tspan><tspan x="3.4" dy="1.2em" class="st4">+ finishCurrent() : Session</tspan></text>			</g>
+				<text x="3.4" y="832.13" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>+ start() : bool</text>			</g>
 		</g>
-		<g id="group29-69" transform="translate(317.48,-566.929)" v:mID="29" v:groupContext="group">
+		<g id="group29-61" transform="translate(317.48,-566.929)" v:mID="29" v:groupContext="group">
 			<title>AuthService</title>
-			<g id="shape26-70" v:mID="26" v:groupContext="shape" transform="translate(0,-62.3622)">
+			<g id="shape26-62" v:mID="26" v:groupContext="shape" transform="translate(0,-62.3622)">
 				<title>Прямоугольник.37</title>
 				<desc>TaskService</desc>
 				<v:userDefs>
@@ -268,7 +262,7 @@
 				<v:textRect cx="120.472" cy="839.055" width="240.95" height="22.6772"/>
 				<rect x="0" y="827.717" width="240.945" height="22.6772" class="st1"/>
 				<text x="108.82" y="849.86" class="st2" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/><v:newlineChar/>TaskService</text>			</g>
-			<g id="shape27-73" v:mID="27" v:groupContext="shape" transform="translate(0,-42.5197)">
+			<g id="shape27-65" v:mID="27" v:groupContext="shape" transform="translate(0,-42.5197)">
 				<title>Прямоугольник.38</title>
 				<desc>- tasks : List&#60;Task&#62;</desc>
 				<v:userDefs>
@@ -277,22 +271,21 @@
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="120.472" cy="840.472" width="240.95" height="19.8425"/>
 				<rect x="0" y="830.551" width="240.945" height="19.8425" class="st1"/>
-				<text x="30.4" y="855.17" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>- tasks : List&#60;Task&#62;</text>			</g>
-			<g id="shape28-76" v:mID="28" v:groupContext="shape">
+				<text x="3.4" y="843.47" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>- tasks : List&#60;Task&#62;</text>			</g>
+			<g id="shape28-68" v:mID="28" v:groupContext="shape">
 				<title>Прямоугольник.38.28</title>
-				<desc>+ create(title : String, plan : int) : Task + incrementProgre...</desc>
+				<desc>+ create() : Task</desc>
 				<v:userDefs>
 					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
 				</v:userDefs>
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="120.472" cy="829.134" width="240.95" height="42.5197"/>
 				<rect x="0" y="807.874" width="240.945" height="42.5197" class="st1"/>
-				<text x="30.4" y="838.43" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>+ create(title : String, plan : int) : Task<tspan
-							x="3.4" dy="1.2em" class="st4">+ incrementProgress(id : int) : void</tspan></text>			</g>
+				<text x="3.4" y="832.13" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>+ create() : Task</text>			</g>
 		</g>
-		<g id="group33-80" transform="translate(600.945,-555.591)" v:mID="33" v:groupContext="group">
+		<g id="group33-71" transform="translate(600.945,-555.591)" v:mID="33" v:groupContext="group">
 			<title>NotificationService</title>
-			<g id="shape30-81" v:mID="30" v:groupContext="shape" transform="translate(-7.99361E-14,-73.7008)">
+			<g id="shape30-72" v:mID="30" v:groupContext="shape" transform="translate(-7.99361E-14,-73.7008)">
 				<title>Прямоугольник.37</title>
 				<desc>SessionJournal</desc>
 				<v:userDefs>
@@ -302,7 +295,7 @@
 				<v:textRect cx="120.472" cy="839.055" width="240.95" height="22.6772"/>
 				<rect x="0" y="827.717" width="240.945" height="22.6772" class="st1"/>
 				<text x="102.47" y="849.86" class="st2" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/><v:newlineChar/>SessionJournal</text>			</g>
-			<g id="shape31-84" v:mID="31" v:groupContext="shape" transform="translate(-7.99361E-14,-42.5197)">
+			<g id="shape31-75" v:mID="31" v:groupContext="shape" transform="translate(-7.99361E-14,-42.5197)">
 				<title>Прямоугольник.38</title>
 				<desc>- sessions : List&#60;Session&#62;</desc>
 				<v:userDefs>
@@ -311,22 +304,21 @@
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="120.472" cy="834.803" width="240.95" height="31.1811"/>
 				<rect x="0" y="819.213" width="240.945" height="31.1811" class="st1"/>
-				<text x="30.4" y="849.5" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>- sessions : List&#60;Session&#62;</text>			</g>
-			<g id="shape32-87" v:mID="32" v:groupContext="shape">
+				<text x="3.4" y="837.8" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>- sessions : List&#60;Session&#62;</text>			</g>
+			<g id="shape32-78" v:mID="32" v:groupContext="shape">
 				<title>Прямоугольник.38.32</title>
-				<desc>+ append(session : Session) : void + filter(criteria : Filter...</desc>
+				<desc>+ append() : void</desc>
 				<v:userDefs>
 					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
 				</v:userDefs>
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="120.472" cy="829.134" width="240.95" height="42.5197"/>
 				<rect x="0" y="807.874" width="240.945" height="42.5197" class="st1"/>
-				<text x="30.4" y="838.43" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>+ append(session : Session) : void<tspan
-							x="3.4" dy="1.2em" class="st4">+ filter(criteria : Filter) : List&#60;Session&#62;</tspan></text>			</g>
+				<text x="3.4" y="832.13" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>+ append() : void</text>			</g>
 		</g>
-		<g id="group37-91" transform="translate(1167.87,-566.929)" v:mID="37" v:groupContext="group">
+		<g id="group37-81" transform="translate(1167.87,-566.929)" v:mID="37" v:groupContext="group">
 			<title>RatesService</title>
-			<g id="shape34-92" v:mID="34" v:groupContext="shape" transform="translate(0,-62.3622)">
+			<g id="shape34-82" v:mID="34" v:groupContext="shape" transform="translate(0,-62.3622)">
 				<title>Прямоугольник.37</title>
 				<desc>SettingsService</desc>
 				<v:userDefs>
@@ -336,7 +328,7 @@
 				<v:textRect cx="120.472" cy="839.055" width="240.95" height="22.6772"/>
 				<rect x="0" y="827.717" width="240.945" height="22.6772" class="st1"/>
 				<text x="101.15" y="849.86" class="st2" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/><v:newlineChar/>SettingsService</text>			</g>
-			<g id="shape35-95" v:mID="35" v:groupContext="shape" transform="translate(0,-31.1811)">
+			<g id="shape35-85" v:mID="35" v:groupContext="shape" transform="translate(0,-31.1811)">
 				<title>Прямоугольник.38</title>
 				<desc>- repository : JsonRepository</desc>
 				<v:userDefs>
@@ -345,22 +337,21 @@
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="120.472" cy="834.803" width="240.95" height="31.1811"/>
 				<rect x="0" y="819.213" width="240.945" height="31.1811" class="st1"/>
-				<text x="30.4" y="849.5" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>- repository : JsonRepository</text>			</g>
-			<g id="shape36-98" v:mID="36" v:groupContext="shape">
+				<text x="3.4" y="837.8" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>- repository : JsonRepository</text>			</g>
+			<g id="shape36-88" v:mID="36" v:groupContext="shape">
 				<title>Прямоугольник.38.36</title>
-				<desc>+ load() : Settings + save(settings : Settings) : void</desc>
+				<desc>+ load() : Settings</desc>
 				<v:userDefs>
 					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
 				</v:userDefs>
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="120.472" cy="834.803" width="240.95" height="31.1811"/>
 				<rect x="0" y="819.213" width="240.945" height="31.1811" class="st1"/>
-				<text x="30.4" y="844.1" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>+ load() : Settings<tspan
-							x="3.4" dy="1.2em" class="st4">+ save(settings : Settings) : void</tspan></text>			</g>
+				<text x="3.4" y="837.8" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>+ load() : Settings</text>			</g>
 		</g>
-		<g id="group41-102" transform="translate(1451.34,-566.929)" v:mID="41" v:groupContext="group">
+		<g id="group41-91" transform="translate(1451.34,-566.929)" v:mID="41" v:groupContext="group">
 			<title>NbrbApiAdapter</title>
-			<g id="shape38-103" v:mID="38" v:groupContext="shape" transform="translate(-2.07834E-13,-62.3622)">
+			<g id="shape38-92" v:mID="38" v:groupContext="shape" transform="translate(-2.07834E-13,-62.3622)">
 				<title>Прямоугольник.37</title>
 				<desc>CsvExporter</desc>
 				<v:userDefs>
@@ -370,7 +361,7 @@
 				<v:textRect cx="110.551" cy="839.055" width="221.11" height="22.6772"/>
 				<rect x="0" y="827.717" width="221.102" height="22.6772" class="st1"/>
 				<text x="98.22" y="849.86" class="st2" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/><v:newlineChar/>CsvExporter</text>			</g>
-			<g id="shape39-106" v:mID="39" v:groupContext="shape" transform="translate(-2.07834E-13,-31.1811)">
+			<g id="shape39-95" v:mID="39" v:groupContext="shape" transform="translate(-2.07834E-13,-31.1811)">
 				<title>Прямоугольник.38</title>
 				<desc>- encoding : String</desc>
 				<v:userDefs>
@@ -379,21 +370,21 @@
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="110.551" cy="834.803" width="221.11" height="31.1811"/>
 				<rect x="0" y="819.213" width="221.102" height="31.1811" class="st1"/>
-				<text x="30.4" y="849.5" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>- encoding : String</text>			</g>
-			<g id="shape40-109" v:mID="40" v:groupContext="shape">
+				<text x="3.4" y="837.8" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>- encoding : String</text>			</g>
+			<g id="shape40-98" v:mID="40" v:groupContext="shape">
 				<title>Прямоугольник.38.40</title>
-				<desc>+ exportSessions(items : List&#60;Session&#62;) : File</desc>
+				<desc>+ export() : File</desc>
 				<v:userDefs>
 					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
 				</v:userDefs>
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="110.551" cy="834.803" width="221.11" height="31.1811"/>
 				<rect x="0" y="819.213" width="221.102" height="31.1811" class="st1"/>
-				<text x="30.4" y="849.5" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>+ exportSessions(items : List&#60;Session&#62;) : File</text>			</g>
+				<text x="3.4" y="837.8" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>+ export() : File</text>			</g>
 		</g>
-		<g id="group45-112" transform="translate(34.0157,-422.362)" v:mID="45" v:groupContext="group">
+		<g id="group45-101" transform="translate(34.0157,-422.362)" v:mID="45" v:groupContext="group">
 			<title>RateProvider</title>
-			<g id="shape42-113" v:mID="42" v:groupContext="shape" transform="translate(0,-39.685)">
+			<g id="shape42-102" v:mID="42" v:groupContext="shape" transform="translate(0,-39.685)">
 				<title>Прямоугольник.37</title>
 				<desc>NotificationService</desc>
 				<v:userDefs>
@@ -403,7 +394,7 @@
 				<v:textRect cx="127.559" cy="833.386" width="255.12" height="34.0157"/>
 				<rect x="0" y="816.378" width="255.118" height="34.0157" class="st1"/>
 				<text x="98.58" y="844.19" class="st2" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/><v:newlineChar/>NotificationService</text>			</g>
-			<g id="shape43-116" v:mID="43" v:groupContext="shape" transform="translate(0,-19.8425)">
+			<g id="shape43-105" v:mID="43" v:groupContext="shape" transform="translate(0,-19.8425)">
 				<title>Прямоугольник.38</title>
 				<desc>- enabled : bool</desc>
 				<v:userDefs>
@@ -412,21 +403,21 @@
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="127.559" cy="840.472" width="255.12" height="19.8425"/>
 				<rect x="0" y="830.551" width="255.118" height="19.8425" class="st1"/>
-				<text x="30.4" y="855.17" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>- enabled : bool</text>			</g>
-			<g id="shape44-119" v:mID="44" v:groupContext="shape">
+				<text x="3.4" y="843.47" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>- enabled : bool</text>			</g>
+			<g id="shape44-108" v:mID="44" v:groupContext="shape">
 				<title>Прямоугольник.38.44</title>
-				<desc>+ showPhaseChanged(phase : Phase) : void</desc>
+				<desc>+ notify() : void</desc>
 				<v:userDefs>
 					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
 				</v:userDefs>
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="127.559" cy="840.472" width="255.12" height="19.8425"/>
 				<rect x="0" y="830.551" width="255.118" height="19.8425" class="st1"/>
-				<text x="30.4" y="855.17" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>+ showPhaseChanged(phase : Phase) : void</text>			</g>
+				<text x="3.4" y="843.47" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>+ notify() : void</text>			</g>
 		</g>
-		<g id="group49-122" transform="translate(317.48,-422.362)" v:mID="49" v:groupContext="group">
+		<g id="group49-111" transform="translate(317.48,-422.362)" v:mID="49" v:groupContext="group">
 			<title>UserRepository</title>
-			<g id="shape46-123" v:mID="46" v:groupContext="shape" transform="translate(0,-51.0236)">
+			<g id="shape46-112" v:mID="46" v:groupContext="shape" transform="translate(0,-51.0236)">
 				<title>Прямоугольник.37</title>
 				<desc>JsonRepository</desc>
 				<v:userDefs>
@@ -436,7 +427,7 @@
 				<v:textRect cx="120.472" cy="839.055" width="240.95" height="22.6772"/>
 				<rect x="0" y="827.717" width="240.945" height="22.6772" class="st1"/>
 				<text x="101.47" y="849.86" class="st2" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/><v:newlineChar/>JsonRepository</text>			</g>
-			<g id="shape47-126" v:mID="47" v:groupContext="shape" transform="translate(0,-31.1811)">
+			<g id="shape47-115" v:mID="47" v:groupContext="shape" transform="translate(0,-31.1811)">
 				<title>Прямоугольник.38</title>
 				<desc>- dataDirectory : Path</desc>
 				<v:userDefs>
@@ -445,22 +436,21 @@
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="120.472" cy="840.472" width="240.95" height="19.8425"/>
 				<rect x="0" y="830.551" width="240.945" height="19.8425" class="st1"/>
-				<text x="30.4" y="855.17" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>- dataDirectory : Path</text>			</g>
-			<g id="shape48-129" v:mID="48" v:groupContext="shape">
+				<text x="3.4" y="843.47" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>- dataDirectory : Path</text>			</g>
+			<g id="shape48-118" v:mID="48" v:groupContext="shape">
 				<title>Прямоугольник.38.48</title>
-				<desc>+ saveTasks(items : List&#60;Task&#62;) : void + saveSessions(items :...</desc>
+				<desc>+ save() : void</desc>
 				<v:userDefs>
 					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
 				</v:userDefs>
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="120.472" cy="834.803" width="240.95" height="31.1811"/>
 				<rect x="0" y="819.213" width="240.945" height="31.1811" class="st1"/>
-				<text x="30.4" y="844.1" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>+ saveTasks(items : List&#60;Task&#62;) : void<tspan
-							x="3.4" dy="1.2em" class="st4">+ saveSessions(items : List&#60;Session&#62;) : void</tspan></text>			</g>
+				<text x="3.4" y="837.8" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>+ save() : void</text>			</g>
 		</g>
-		<g id="group53-133" transform="translate(600.945,-422.362)" v:mID="53" v:groupContext="group">
+		<g id="group53-121" transform="translate(600.945,-422.362)" v:mID="53" v:groupContext="group">
 			<title>NotificationRuleRepository</title>
-			<g id="shape50-134" v:mID="50" v:groupContext="shape" transform="translate(-7.99361E-14,-51.0236)">
+			<g id="shape50-122" v:mID="50" v:groupContext="shape" transform="translate(-7.99361E-14,-51.0236)">
 				<title>Прямоугольник.37</title>
 				<desc>AnalyticsSummary</desc>
 				<v:userDefs>
@@ -470,31 +460,30 @@
 				<v:textRect cx="120.472" cy="839.055" width="240.95" height="22.6772"/>
 				<rect x="0" y="827.717" width="240.945" height="22.6772" class="st1"/>
 				<text x="92.15" y="849.86" class="st2" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/><v:newlineChar/>AnalyticsSummary</text>			</g>
-			<g id="shape51-137" v:mID="51" v:groupContext="shape" transform="translate(-7.99361E-14,-31.1811)">
+			<g id="shape51-125" v:mID="51" v:groupContext="shape" transform="translate(-7.99361E-14,-31.1811)">
 				<title>Прямоугольник.38</title>
-				<desc>- completedPomodoros : int - focusMinutes : int</desc>
+				<desc>- completed : int</desc>
 				<v:userDefs>
 					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
 				</v:userDefs>
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="120.472" cy="840.472" width="240.95" height="19.8425"/>
 				<rect x="0" y="830.551" width="240.945" height="19.8425" class="st1"/>
-				<text x="30.4" y="849.77" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>- completedPomodoros : int<tspan
-							x="3.4" dy="1.2em" class="st4">-</tspan> focusMinutes : int</text>			</g>
-			<g id="shape52-141" v:mID="52" v:groupContext="shape">
+				<text x="3.4" y="843.47" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>- completed : int</text>			</g>
+			<g id="shape52-128" v:mID="52" v:groupContext="shape">
 				<title>Прямоугольник.38.52</title>
-				<desc>+ completionRate(goal : int) : double</desc>
+				<desc>+ rate() : double</desc>
 				<v:userDefs>
 					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
 				</v:userDefs>
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="120.472" cy="834.803" width="240.95" height="31.1811"/>
 				<rect x="0" y="819.213" width="240.945" height="31.1811" class="st1"/>
-				<text x="30.4" y="849.5" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>+ completionRate(goal : int) : double</text>			</g>
+				<text x="3.4" y="837.8" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>+ rate() : double</text>			</g>
 		</g>
-		<g id="group57-144" transform="translate(884.409,-422.362)" v:mID="57" v:groupContext="group">
+		<g id="group57-131" transform="translate(884.409,-422.362)" v:mID="57" v:groupContext="group">
 			<title>NotificationEventRepository</title>
-			<g id="shape54-145" v:mID="54" v:groupContext="shape" transform="translate(-7.99361E-14,-51.0236)">
+			<g id="shape54-132" v:mID="54" v:groupContext="shape" transform="translate(-7.99361E-14,-51.0236)">
 				<title>Прямоугольник.37</title>
 				<desc>Task</desc>
 				<v:userDefs>
@@ -504,19 +493,17 @@
 				<v:textRect cx="120.472" cy="839.055" width="240.95" height="22.6772"/>
 				<rect x="0" y="827.717" width="240.945" height="22.6772" class="st1"/>
 				<text x="126.81" y="849.86" class="st2" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/><v:newlineChar/>Task</text>			</g>
-			<g id="shape55-148" v:mID="55" v:groupContext="shape" transform="translate(-7.99361E-14,-31.1811)">
+			<g id="shape55-135" v:mID="55" v:groupContext="shape" transform="translate(-7.99361E-14,-31.1811)">
 				<title>Прямоугольник.38</title>
-				<desc>- id : int - title : String - plannedPomodoros : int - comple...</desc>
+				<desc>- id : int</desc>
 				<v:userDefs>
 					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
 				</v:userDefs>
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="120.472" cy="840.472" width="240.95" height="19.8425"/>
 				<rect x="0" y="830.551" width="240.945" height="19.8425" class="st1"/>
-				<text x="30.4" y="838.97" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>- id : int<tspan
-							x="3.4" dy="1.2em" class="st4">-</tspan> title : String<tspan x="3.4" dy="1.2em" class="st4">-</tspan> plannedPomodoros : int<tspan
-							x="3.4" dy="1.2em" class="st4">-</tspan> completedPomodoros : int</text>			</g>
-			<g id="shape56-154" v:mID="56" v:groupContext="shape">
+				<text x="3.4" y="843.47" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>- id : int</text>			</g>
+			<g id="shape56-138" v:mID="56" v:groupContext="shape">
 				<title>Прямоугольник.38.56</title>
 				<desc>+ isCompleted() : bool</desc>
 				<v:userDefs>
@@ -525,11 +512,11 @@
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="120.472" cy="834.803" width="240.95" height="31.1811"/>
 				<rect x="0" y="819.213" width="240.945" height="31.1811" class="st1"/>
-				<text x="30.4" y="849.5" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>+ isCompleted() : bool</text>			</g>
+				<text x="3.4" y="837.8" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>+ isCompleted() : bool</text>			</g>
 		</g>
-		<g id="group61-157" transform="translate(1167.87,-422.362)" v:mID="61" v:groupContext="group">
+		<g id="group61-141" transform="translate(1167.87,-422.362)" v:mID="61" v:groupContext="group">
 			<title>RateRepository</title>
-			<g id="shape58-158" v:mID="58" v:groupContext="shape" transform="translate(0,-51.0236)">
+			<g id="shape58-142" v:mID="58" v:groupContext="shape" transform="translate(0,-51.0236)">
 				<title>Прямоугольник.37</title>
 				<desc>Session</desc>
 				<v:userDefs>
@@ -539,19 +526,17 @@
 				<v:textRect cx="120.472" cy="839.055" width="240.95" height="22.6772"/>
 				<rect x="0" y="827.717" width="240.945" height="22.6772" class="st1"/>
 				<text x="120.14" y="849.86" class="st2" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/><v:newlineChar/>Session</text>			</g>
-			<g id="shape59-161" v:mID="59" v:groupContext="shape" transform="translate(0,-31.1811)">
+			<g id="shape59-145" v:mID="59" v:groupContext="shape" transform="translate(0,-31.1811)">
 				<title>Прямоугольник.38</title>
-				<desc>- id : int - startedAt : DateTime - durationMinutes : int - s...</desc>
+				<desc>- durationMinutes : int</desc>
 				<v:userDefs>
 					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
 				</v:userDefs>
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="120.472" cy="840.472" width="240.95" height="19.8425"/>
 				<rect x="0" y="830.551" width="240.945" height="19.8425" class="st1"/>
-				<text x="30.4" y="838.97" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>- id : int<tspan
-							x="3.4" dy="1.2em" class="st4">-</tspan> startedAt : DateTime<tspan x="3.4" dy="1.2em" class="st4">-</tspan> durationMinutes : int<tspan
-							x="3.4" dy="1.2em" class="st4">-</tspan> status : SessionStatus</text>			</g>
-			<g id="shape60-167" v:mID="60" v:groupContext="shape">
+				<text x="3.4" y="843.47" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>- durationMinutes : int</text>			</g>
+			<g id="shape60-148" v:mID="60" v:groupContext="shape">
 				<title>Прямоугольник.38.60</title>
 				<desc>+ isWork() : bool</desc>
 				<v:userDefs>
@@ -560,11 +545,11 @@
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="120.472" cy="834.803" width="240.95" height="31.1811"/>
 				<rect x="0" y="819.213" width="240.945" height="31.1811" class="st1"/>
-				<text x="30.4" y="849.5" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>+ isWork() : bool</text>			</g>
+				<text x="3.4" y="837.8" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>+ isWork() : bool</text>			</g>
 		</g>
-		<g id="group65-170" transform="translate(1451.34,-411.024)" v:mID="65" v:groupContext="group">
+		<g id="group65-151" transform="translate(1451.34,-411.024)" v:mID="65" v:groupContext="group">
 			<title>IRateSource</title>
-			<g id="shape62-171" v:mID="62" v:groupContext="shape" transform="translate(-2.07834E-13,-51.0236)">
+			<g id="shape62-152" v:mID="62" v:groupContext="shape" transform="translate(-2.07834E-13,-51.0236)">
 				<title>Прямоугольник.37</title>
 				<desc>&#60;&#60;enumeration&#62;&#62; TimerState</desc>
 				<v:userDefs>
@@ -574,14 +559,14 @@
 				<v:textRect cx="110.551" cy="833.386" width="221.11" height="34.0157"/>
 				<rect x="0" y="816.378" width="221.102" height="34.0157" class="st1"/>
 				<text x="56.87" y="844.19" class="st2" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/><v:newlineChar/>&#60;&#60;enumeration&#62;&#62; TimerState</text>			</g>
-			<g id="shape63-174" v:mID="63" v:groupContext="shape" transform="translate(-2.07834E-13,-31.1811)">
+			<g id="shape63-155" v:mID="63" v:groupContext="shape" transform="translate(-2.07834E-13,-31.1811)">
 				<title>Прямоугольник.38</title>
 				<v:userDefs>
 					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
 				</v:userDefs>
 				<rect x="0" y="830.551" width="221.102" height="19.8425" class="st1"/>
 			</g>
-			<g id="shape64-176" v:mID="64" v:groupContext="shape">
+			<g id="shape64-157" v:mID="64" v:groupContext="shape">
 				<title>Прямоугольник.38.64</title>
 				<desc>Idle Running Paused</desc>
 				<v:userDefs>
@@ -590,12 +575,12 @@
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="110.551" cy="834.803" width="221.11" height="31.1811"/>
 				<rect x="0" y="819.213" width="221.102" height="31.1811" class="st1"/>
-				<text x="30.4" y="838.7" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>Idle<tspan
-							x="3.4" dy="1.2em" class="st4">Running</tspan><tspan x="3.4" dy="1.2em" class="st4">Paused</tspan></text>			</g>
+				<text x="30.4" y="838.7" class="st4" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>Idle<tspan
+							x="3.4" dy="1.2em" class="st5">Running</tspan><tspan x="3.4" dy="1.2em" class="st5">Paused</tspan></text>			</g>
 		</g>
-		<g id="group69-181" transform="translate(34.0157,-221.102)" v:mID="69" v:groupContext="group">
+		<g id="group69-162" transform="translate(34.0157,-221.102)" v:mID="69" v:groupContext="group">
 			<title>ConversionResult</title>
-			<g id="shape66-182" v:mID="66" v:groupContext="shape" transform="translate(0,-85.0394)">
+			<g id="shape66-163" v:mID="66" v:groupContext="shape" transform="translate(0,-85.0394)">
 				<title>Прямоугольник.37</title>
 				<desc>Settings</desc>
 				<v:userDefs>
@@ -605,18 +590,17 @@
 				<v:textRect cx="127.559" cy="833.386" width="255.12" height="34.0157"/>
 				<rect x="0" y="816.378" width="255.118" height="34.0157" class="st1"/>
 				<text x="126.22" y="844.19" class="st2" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/><v:newlineChar/>Settings</text>			</g>
-			<g id="shape67-185" v:mID="67" v:groupContext="shape" transform="translate(0,-19.8425)">
+			<g id="shape67-166" v:mID="67" v:groupContext="shape" transform="translate(0,-19.8425)">
 				<title>Прямоугольник.38</title>
-				<desc>- workMinutes : int - shortBreakMinutes : int - longBreakMinu...</desc>
+				<desc>- workMinutes : int</desc>
 				<v:userDefs>
 					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
 				</v:userDefs>
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="127.559" cy="817.795" width="255.12" height="65.1969"/>
 				<rect x="0" y="785.197" width="255.118" height="65.1969" class="st1"/>
-				<text x="30.4" y="821.7" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>- workMinutes : int<tspan
-							x="3.4" dy="1.2em" class="st4">-</tspan> shortBreakMinutes : int<tspan x="3.4" dy="1.2em" class="st4">-</tspan> longBreakMinutes : int</text>			</g>
-			<g id="shape68-190" v:mID="68" v:groupContext="shape">
+				<text x="3.4" y="820.8" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>- workMinutes : int</text>			</g>
+			<g id="shape68-169" v:mID="68" v:groupContext="shape">
 				<title>Прямоугольник.38.68</title>
 				<v:userDefs>
 					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
@@ -624,9 +608,9 @@
 				<rect x="0" y="830.551" width="255.118" height="19.8425" class="st1"/>
 			</g>
 		</g>
-		<g id="group73-192" transform="translate(317.48,-255.118)" v:mID="73" v:groupContext="group">
+		<g id="group73-171" transform="translate(317.48,-255.118)" v:mID="73" v:groupContext="group">
 			<title>User</title>
-			<g id="shape70-193" v:mID="70" v:groupContext="shape" transform="translate(0,-62.3622)">
+			<g id="shape70-172" v:mID="70" v:groupContext="shape" transform="translate(0,-62.3622)">
 				<title>Прямоугольник.37</title>
 				<desc>&#60;&#60;enumeration&#62;&#62; Phase</desc>
 				<v:userDefs>
@@ -636,7 +620,7 @@
 				<v:textRect cx="120.472" cy="839.055" width="240.95" height="22.6772"/>
 				<rect x="0" y="827.717" width="240.945" height="22.6772" class="st1"/>
 				<text x="79.45" y="849.86" class="st2" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/><v:newlineChar/>&#60;&#60;enumeration&#62;&#62; Phase</text>			</g>
-			<g id="shape71-196" v:mID="71" v:groupContext="shape" transform="translate(0,-19.8425)">
+			<g id="shape71-175" v:mID="71" v:groupContext="shape" transform="translate(0,-19.8425)">
 				<title>Прямоугольник.38</title>
 				<desc>Work ShortBreak LongBreak</desc>
 				<v:userDefs>
@@ -645,9 +629,9 @@
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="120.472" cy="829.134" width="240.95" height="42.5197"/>
 				<rect x="0" y="807.874" width="240.945" height="42.5197" class="st1"/>
-				<text x="30.4" y="833.03" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>Work<tspan
-							x="3.4" dy="1.2em" class="st4">ShortBreak</tspan><tspan x="3.4" dy="1.2em" class="st4">LongBreak</tspan></text>			</g>
-			<g id="shape72-201" v:mID="72" v:groupContext="shape">
+				<text x="30.4" y="833.03" class="st4" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>Work<tspan
+							x="3.4" dy="1.2em" class="st5">ShortBreak</tspan><tspan x="3.4" dy="1.2em" class="st5">LongBreak</tspan></text>			</g>
+			<g id="shape72-180" v:mID="72" v:groupContext="shape">
 				<title>Прямоугольник.38.72</title>
 				<v:userDefs>
 					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
@@ -655,9 +639,9 @@
 				<rect x="0" y="830.551" width="240.945" height="19.8425" class="st1"/>
 			</g>
 		</g>
-		<g id="group77-203" transform="translate(600.945,-221.102)" v:mID="77" v:groupContext="group">
+		<g id="group77-182" transform="translate(600.945,-221.102)" v:mID="77" v:groupContext="group">
 			<title>NotificationRule</title>
-			<g id="shape74-204" v:mID="74" v:groupContext="shape" transform="translate(-7.99361E-14,-96.378)">
+			<g id="shape74-183" v:mID="74" v:groupContext="shape" transform="translate(-7.99361E-14,-96.378)">
 				<title>Прямоугольник.37</title>
 				<desc>&#60;&#60;enumeration&#62;&#62; SessionStatus</desc>
 				<v:userDefs>
@@ -667,7 +651,7 @@
 				<v:textRect cx="120.472" cy="839.055" width="240.95" height="22.6772"/>
 				<rect x="0" y="827.717" width="240.945" height="22.6772" class="st1"/>
 				<text x="60.44" y="849.86" class="st2" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/><v:newlineChar/>&#60;&#60;enumeration&#62;&#62; SessionStatus</text>			</g>
-			<g id="shape75-207" v:mID="75" v:groupContext="shape" transform="translate(-7.99361E-14,-19.8425)">
+			<g id="shape75-186" v:mID="75" v:groupContext="shape" transform="translate(-7.99361E-14,-19.8425)">
 				<title>Прямоугольник.38</title>
 				<desc>Completed Interrupted</desc>
 				<v:userDefs>
@@ -676,9 +660,9 @@
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="120.472" cy="812.126" width="240.95" height="76.5354"/>
 				<rect x="0" y="773.858" width="240.945" height="76.5354" class="st1"/>
-				<text x="30.4" y="821.43" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>Completed<tspan
-							x="3.4" dy="1.2em" class="st4">Interrupted</tspan></text>			</g>
-			<g id="shape76-211" v:mID="76" v:groupContext="shape">
+				<text x="30.4" y="821.43" class="st4" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>Completed<tspan
+							x="3.4" dy="1.2em" class="st5">Interrupted</tspan></text>			</g>
+			<g id="shape76-190" v:mID="76" v:groupContext="shape">
 				<title>Прямоугольник.38.76</title>
 				<v:userDefs>
 					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
@@ -686,9 +670,9 @@
 				<rect x="0" y="830.551" width="240.945" height="19.8425" class="st1"/>
 			</g>
 		</g>
-		<g id="group81-213" transform="translate(884.409,-221.102)" v:mID="81" v:groupContext="group">
+		<g id="group81-192" transform="translate(884.409,-221.102)" v:mID="81" v:groupContext="group">
 			<title>NotificationEvent</title>
-			<g id="shape78-214" v:mID="78" v:groupContext="shape" transform="translate(-7.99361E-14,-96.378)">
+			<g id="shape78-193" v:mID="78" v:groupContext="shape" transform="translate(-7.99361E-14,-96.378)">
 				<title>Прямоугольник.37</title>
 				<desc>&#60;&#60;enumeration&#62;&#62; TaskStatus</desc>
 				<v:userDefs>
@@ -698,7 +682,7 @@
 				<v:textRect cx="120.472" cy="839.055" width="240.95" height="22.6772"/>
 				<rect x="0" y="827.717" width="240.945" height="22.6772" class="st1"/>
 				<text x="67.12" y="849.86" class="st2" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/><v:newlineChar/>&#60;&#60;enumeration&#62;&#62; TaskStatus</text>			</g>
-			<g id="shape79-217" v:mID="79" v:groupContext="shape" transform="translate(-7.99361E-14,-19.8425)">
+			<g id="shape79-196" v:mID="79" v:groupContext="shape" transform="translate(-7.99361E-14,-19.8425)">
 				<title>Прямоугольник.38</title>
 				<desc>Active Completed Archived</desc>
 				<v:userDefs>
@@ -707,9 +691,9 @@
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="120.472" cy="812.126" width="240.95" height="76.5354"/>
 				<rect x="0" y="773.858" width="240.945" height="76.5354" class="st1"/>
-				<text x="30.4" y="816.03" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>Active<tspan
-							x="3.4" dy="1.2em" class="st4">Completed</tspan><tspan x="3.4" dy="1.2em" class="st4">Archived</tspan></text>			</g>
-			<g id="shape80-222" v:mID="80" v:groupContext="shape">
+				<text x="30.4" y="816.03" class="st4" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>Active<tspan
+							x="3.4" dy="1.2em" class="st5">Completed</tspan><tspan x="3.4" dy="1.2em" class="st5">Archived</tspan></text>			</g>
+			<g id="shape80-201" v:mID="80" v:groupContext="shape">
 				<title>Прямоугольник.38.80</title>
 				<v:userDefs>
 					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
@@ -717,9 +701,9 @@
 				<rect x="0" y="830.551" width="240.945" height="19.8425" class="st1"/>
 			</g>
 		</g>
-		<g id="group85-224" transform="translate(1167.87,-232.441)" v:mID="85" v:groupContext="group">
+		<g id="group85-203" transform="translate(1167.87,-232.441)" v:mID="85" v:groupContext="group">
 			<title>RateSnapshot</title>
-			<g id="shape82-225" v:mID="82" v:groupContext="shape" transform="translate(0,-85.0394)">
+			<g id="shape82-204" v:mID="82" v:groupContext="shape" transform="translate(0,-85.0394)">
 				<title>Прямоугольник.37</title>
 				<desc>Filter</desc>
 				<v:userDefs>
@@ -729,18 +713,17 @@
 				<v:textRect cx="120.472" cy="839.055" width="240.95" height="22.6772"/>
 				<rect x="0" y="827.717" width="240.945" height="22.6772" class="st1"/>
 				<text x="125.47" y="849.86" class="st2" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/><v:newlineChar/>Filter</text>			</g>
-			<g id="shape83-228" v:mID="83" v:groupContext="shape" transform="translate(0,-19.8425)">
+			<g id="shape83-207" v:mID="83" v:groupContext="shape" transform="translate(0,-19.8425)">
 				<title>Прямоугольник.38</title>
-				<desc>- taskId : int? - status : SessionStatus?</desc>
+				<desc>- taskId : int?</desc>
 				<v:userDefs>
 					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
 				</v:userDefs>
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="120.472" cy="817.795" width="240.95" height="65.1969"/>
 				<rect x="0" y="785.197" width="240.945" height="65.1969" class="st1"/>
-				<text x="30.4" y="827.1" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>- taskId : int?<tspan
-							x="3.4" dy="1.2em" class="st4">-</tspan> status : SessionStatus?</text>			</g>
-			<g id="shape84-232" v:mID="84" v:groupContext="shape">
+				<text x="3.4" y="820.8" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>- taskId : int?</text>			</g>
+			<g id="shape84-210" v:mID="84" v:groupContext="shape">
 				<title>Прямоугольник.38.84</title>
 				<v:userDefs>
 					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
@@ -748,9 +731,9 @@
 				<rect x="0" y="830.551" width="240.945" height="19.8425" class="st1"/>
 			</g>
 		</g>
-		<g id="group89-234" transform="translate(1451.34,-243.78)" v:mID="89" v:groupContext="group">
+		<g id="group89-212" transform="translate(1451.34,-243.78)" v:mID="89" v:groupContext="group">
 			<title>ExchangeRate</title>
-			<g id="shape86-235" v:mID="86" v:groupContext="shape" transform="translate(-2.07834E-13,-73.7008)">
+			<g id="shape86-213" v:mID="86" v:groupContext="shape" transform="translate(-2.07834E-13,-73.7008)">
 				<title>Прямоугольник.37</title>
 				<desc>JsonStorage</desc>
 				<v:userDefs>
@@ -760,31 +743,30 @@
 				<v:textRect cx="110.551" cy="839.055" width="221.11" height="22.6772"/>
 				<rect x="0" y="827.717" width="221.102" height="22.6772" class="st1"/>
 				<text x="99.55" y="849.86" class="st2" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/><v:newlineChar/>JsonStorage</text>			</g>
-			<g id="shape87-238" v:mID="87" v:groupContext="shape" transform="translate(-2.07834E-13,-19.8425)">
+			<g id="shape87-216" v:mID="87" v:groupContext="shape" transform="translate(-2.07834E-13,-19.8425)">
 				<title>Прямоугольник.38</title>
-				<desc>- tasks.json : File - sessions.json : File - settings.json : ...</desc>
+				<desc>- tasks.json : File</desc>
 				<v:userDefs>
 					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
 				</v:userDefs>
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="110.551" cy="823.465" width="221.11" height="53.8583"/>
 				<rect x="0" y="796.535" width="221.102" height="53.8583" class="st1"/>
-				<text x="30.4" y="827.36" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>- tasks.json : File<tspan
-							x="3.4" dy="1.2em" class="st4">-</tspan> sessions.json : File<tspan x="3.4" dy="1.2em" class="st4">-</tspan> settings.json : File</text>			</g>
-			<g id="shape88-243" v:mID="88" v:groupContext="shape">
+				<text x="3.4" y="826.46" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>- tasks.json : File</text>			</g>
+			<g id="shape88-219" v:mID="88" v:groupContext="shape">
 				<title>Прямоугольник.38.88</title>
-				<desc>+ atomicWrite() : void</desc>
+				<desc>+ write() : void</desc>
 				<v:userDefs>
 					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
 				</v:userDefs>
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="110.551" cy="840.472" width="221.11" height="19.8425"/>
 				<rect x="0" y="830.551" width="221.102" height="19.8425" class="st1"/>
-				<text x="30.4" y="855.17" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>+ atomicWrite() : void</text>			</g>
+				<text x="3.4" y="843.47" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>+ write() : void</text>			</g>
 		</g>
-		<g id="group93-246" transform="translate(1451.34,-53.8583)" v:mID="93" v:groupContext="group">
+		<g id="group93-222" transform="translate(1451.34,-53.8583)" v:mID="93" v:groupContext="group">
 			<title>Currency</title>
-			<g id="shape90-247" v:mID="90" v:groupContext="shape" transform="translate(-2.07834E-13,-51.0236)">
+			<g id="shape90-223" v:mID="90" v:groupContext="shape" transform="translate(-2.07834E-13,-51.0236)">
 				<title>Прямоугольник.37</title>
 				<desc>CsvFile</desc>
 				<v:userDefs>
@@ -794,7 +776,7 @@
 				<v:textRect cx="110.551" cy="839.055" width="221.11" height="22.6772"/>
 				<rect x="0" y="827.717" width="221.102" height="22.6772" class="st1"/>
 				<text x="109.88" y="849.86" class="st2" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/><v:newlineChar/>CsvFile</text>			</g>
-			<g id="shape91-250" v:mID="91" v:groupContext="shape" transform="translate(-2.07834E-13,-19.8425)">
+			<g id="shape91-226" v:mID="91" v:groupContext="shape" transform="translate(-2.07834E-13,-19.8425)">
 				<title>Прямоугольник.38</title>
 				<desc>- path : Path</desc>
 				<v:userDefs>
@@ -803,8 +785,8 @@
 				<v:textBlock v:margins="rect(1.70079,3.40157,1.70079,3.40157)"/>
 				<v:textRect cx="110.551" cy="834.803" width="221.11" height="31.1811"/>
 				<rect x="0" y="819.213" width="221.102" height="31.1811" class="st1"/>
-				<text x="30.4" y="849.5" class="st3" v:langID="1049"><v:paragraph/><v:tabList/><v:newlineChar/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:space/><v:newlineChar/>- path : Path</text>			</g>
-			<g id="shape92-253" v:mID="92" v:groupContext="shape">
+				<text x="3.4" y="837.8" class="st3" v:langID="1049"><v:paragraph/><v:tabList/>- path : Path</text>			</g>
+			<g id="shape92-229" v:mID="92" v:groupContext="shape">
 				<title>Прямоугольник.38.92</title>
 				<v:userDefs>
 					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
@@ -812,99 +794,99 @@
 				<rect x="0" y="830.551" width="221.102" height="19.8425" class="st1"/>
 			</g>
 		</g>
-		<g id="shape94-255" v:mID="94" v:groupContext="shape" transform="translate(1011.97,141.732) rotate(90)">
+		<g id="shape94-231" v:mID="94" v:groupContext="shape" transform="translate(1011.97,141.732) rotate(90)">
 			<title>Лист.94</title>
-			<path d="M0 850.39 L56.69 850.39" class="st5"/>
+			<path d="M0 850.39 L56.69 850.39" class="st6"/>
 		</g>
-		<g id="shape95-261" v:mID="95" v:groupContext="shape" transform="translate(1011.97,294.803) rotate(90)">
+		<g id="shape95-237" v:mID="95" v:groupContext="shape" transform="translate(1011.97,294.803) rotate(90)">
 			<title>Лист.95</title>
-			<path d="M0 850.39 L59.53 850.39" class="st5"/>
+			<path d="M0 850.39 L59.53 850.39" class="st6"/>
 		</g>
-		<g id="shape96-266" v:mID="96" v:groupContext="shape" transform="translate(1288.35,130.394) rotate(90)">
+		<g id="shape96-242" v:mID="96" v:groupContext="shape" transform="translate(1288.35,130.394) rotate(90)">
 			<title>Лист.96</title>
-			<path d="M0 850.39 L68.03 850.39" class="st5"/>
+			<path d="M0 850.39 L68.03 850.39" class="st6"/>
 		</g>
-		<g id="shape97-271" v:mID="97" v:groupContext="shape" transform="translate(1288.35,283.465) rotate(90)">
+		<g id="shape97-247" v:mID="97" v:groupContext="shape" transform="translate(1288.35,283.465) rotate(90)">
 			<title>Лист.97</title>
-			<path d="M0 850.39 L70.87 850.39" class="st5"/>
+			<path d="M0 850.39 L70.87 850.39" class="st6"/>
 		</g>
-		<g id="shape98-276" v:mID="98" v:groupContext="shape" transform="translate(1288.35,428.031) rotate(90)">
+		<g id="shape98-252" v:mID="98" v:groupContext="shape" transform="translate(1288.35,428.031) rotate(90)">
 			<title>Лист.98</title>
-			<path d="M0 850.39 L82.2 850.39" class="st5"/>
+			<path d="M0 850.39 L82.2 850.39" class="st6"/>
 		</g>
-		<g id="shape99-281" v:mID="99" v:groupContext="shape" transform="translate(1571.81,141.732) rotate(90)">
+		<g id="shape99-257" v:mID="99" v:groupContext="shape" transform="translate(1571.81,141.732) rotate(90)">
 			<title>Лист.99</title>
-			<path d="M0 850.39 L56.69 850.39" class="st5"/>
+			<path d="M0 850.39 L56.69 850.39" class="st6"/>
 		</g>
-		<g id="shape100-286" v:mID="100" v:groupContext="shape" transform="translate(1571.81,294.803) rotate(90)">
+		<g id="shape100-262" v:mID="100" v:groupContext="shape" transform="translate(1571.81,294.803) rotate(90)">
 			<title>Лист.100</title>
-			<path d="M0 850.39 L59.53 850.39" class="st5"/>
+			<path d="M0 850.39 L59.53 850.39" class="st6"/>
 		</g>
-		<g id="shape101-291" v:mID="101" v:groupContext="shape" transform="translate(1571.81,428.031) rotate(90)">
+		<g id="shape101-267" v:mID="101" v:groupContext="shape" transform="translate(1571.81,428.031) rotate(90)">
 			<title>Лист.101</title>
-			<path d="M0 850.39 L82.2 850.39" class="st5"/>
+			<path d="M0 850.39 L82.2 850.39" class="st6"/>
 		</g>
-		<g id="shape102-296" v:mID="102" v:groupContext="shape" transform="translate(1855.28,428.031) rotate(90)">
+		<g id="shape102-272" v:mID="102" v:groupContext="shape" transform="translate(1855.28,428.031) rotate(90)">
 			<title>Лист.102</title>
-			<path d="M0 850.39 L82.2 850.39" class="st5"/>
+			<path d="M0 850.39 L82.2 850.39" class="st6"/>
 		</g>
-		<g id="shape103-301" v:mID="103" v:groupContext="shape" transform="translate(2138.74,141.732) rotate(90)">
+		<g id="shape103-277" v:mID="103" v:groupContext="shape" transform="translate(2138.74,141.732) rotate(90)">
 			<title>Лист.103</title>
-			<path d="M0 850.39 L56.69 850.39" class="st5"/>
+			<path d="M0 850.39 L56.69 850.39" class="st6"/>
 		</g>
-		<g id="shape104-306" v:mID="104" v:groupContext="shape" transform="translate(2138.74,283.465) rotate(90)">
+		<g id="shape104-282" v:mID="104" v:groupContext="shape" transform="translate(2138.74,283.465) rotate(90)">
 			<title>Лист.104</title>
-			<path d="M0 850.39 L70.87 850.39" class="st5"/>
+			<path d="M0 850.39 L70.87 850.39" class="st6"/>
 		</g>
-		<g id="shape105-311" v:mID="105" v:groupContext="shape" transform="translate(2138.74,428.031) rotate(90)">
+		<g id="shape105-287" v:mID="105" v:groupContext="shape" transform="translate(2138.74,428.031) rotate(90)">
 			<title>Лист.105</title>
-			<path d="M0 850.39 L82.2 850.39" class="st5"/>
+			<path d="M0 850.39 L82.2 850.39" class="st6"/>
 		</g>
-		<g id="shape106-316" v:mID="106" v:groupContext="shape" transform="translate(2412.28,130.394) rotate(90)">
+		<g id="shape106-292" v:mID="106" v:groupContext="shape" transform="translate(2412.28,130.394) rotate(90)">
 			<title>Лист.106</title>
-			<path d="M0 850.39 L68.03 850.39" class="st5"/>
+			<path d="M0 850.39 L68.03 850.39" class="st6"/>
 		</g>
-		<g id="shape107-321" v:mID="107" v:groupContext="shape" transform="translate(2412.28,283.465) rotate(90)">
+		<g id="shape107-297" v:mID="107" v:groupContext="shape" transform="translate(2412.28,283.465) rotate(90)">
 			<title>Лист.107</title>
-			<path d="M0 850.39 L61.36 850.39" class="st7"/>
+			<path d="M0 850.39 L61.36 850.39" class="st8"/>
 		</g>
-		<g id="shape108-327" v:mID="108" v:groupContext="shape" transform="translate(1408.82,-755.433)">
+		<g id="shape108-303" v:mID="108" v:groupContext="shape" transform="translate(1408.82,-755.433)">
 			<title>Лист.108</title>
-			<path d="M0 850.39 L42.52 850.39" class="st5"/>
+			<path d="M0 850.39 L42.52 850.39" class="st6"/>
 		</g>
-		<g id="shape109-332" v:mID="109" v:groupContext="shape" transform="translate(1408.82,-613.701)">
+		<g id="shape109-308" v:mID="109" v:groupContext="shape" transform="translate(1408.82,-613.701)">
 			<title>Лист.109</title>
-			<path d="M0 850.39 L42.52 850.39" class="st5"/>
+			<path d="M0 850.39 L42.52 850.39" class="st6"/>
 		</g>
-		<g id="shape111-337" v:mID="111" v:groupContext="shape" transform="translate(1139.53,256.252) rotate(90)">
+		<g id="shape111-313" v:mID="111" v:groupContext="shape" transform="translate(1139.53,256.252) rotate(90)">
 			<title>Лист.111</title>
-			<path d="M0 850.39 L0 839.06 L313.51 839.06 L313.51 850.39 L0 850.39 Z" class="st8"/>
-			<path d="M0 850.39 L0 839.06 L313.51 839.06 L313.51 850.39" class="st9"/>
+			<path d="M0 850.39 L0 839.06 L313.51 839.06 L313.51 850.39 L0 850.39 Z" class="st9"/>
+			<path d="M0 850.39 L0 839.06 L313.51 839.06 L313.51 850.39" class="st10"/>
 		</g>
-		<g id="shape112-341" v:mID="112" v:groupContext="shape" transform="translate(541.421,-297.468) rotate(-1.14576)">
+		<g id="shape112-317" v:mID="112" v:groupContext="shape" transform="translate(541.421,-297.468) rotate(-1.14576)">
 			<title>Лист.112</title>
-			<path d="M0 850.39 L42.53 850.39" class="st10"/>
+			<path d="M0 850.39 L42.53 850.39" class="st11"/>
 		</g>
-		<g id="shape113-344" v:mID="113" v:groupContext="shape" transform="translate(841.89,-280.63)">
+		<g id="shape113-320" v:mID="113" v:groupContext="shape" transform="translate(841.89,-280.63)">
 			<title>Лист.113</title>
-			<path d="M0 850.39 L42.52 850.39" class="st10"/>
+			<path d="M0 850.39 L42.52 850.39" class="st11"/>
 		</g>
-		<g id="shape115-347" v:mID="115" v:groupContext="shape" transform="translate(1408.82,-282.047)">
+		<g id="shape115-323" v:mID="115" v:groupContext="shape" transform="translate(1408.82,-282.047)">
 			<title>Лист.115</title>
-			<path d="M0 846.14 L5.95 850.39 L11.91 846.14 L5.95 841.89 L0 846.14 Z" class="st11"/>
+			<path d="M0 846.14 L5.95 850.39 L11.91 846.14 L5.95 841.89 L0 846.14 Z" class="st12"/>
 		</g>
-		<g id="shape116-349" v:mID="116" v:groupContext="shape" transform="translate(2467.56,606.614) rotate(90)">
+		<g id="shape116-325" v:mID="116" v:groupContext="shape" transform="translate(2467.56,606.614) rotate(90)">
 			<title>Лист.116</title>
-			<path d="M0 850.39 L116.22 850.39" class="st10"/>
+			<path d="M0 850.39 L116.22 850.39" class="st11"/>
 		</g>
-		<g id="shape117-352" v:mID="117" v:groupContext="shape" transform="translate(822.016,-215.131) rotate(6.79383)">
+		<g id="shape117-328" v:mID="117" v:groupContext="shape" transform="translate(822.016,-215.131) rotate(6.79383)">
 			<title>Лист.117</title>
-			<path d="M0 850.39 L7.04 909.5 L786.73 816.62 L790.75 850.39 L0 850.39 Z" class="st8"/>
-			<path d="M0 850.39 L7.04 909.5 L786.73 816.62 L790.75 850.39" class="st10"/>
+			<path d="M0 850.39 L7.04 909.5 L786.73 816.62 L790.75 850.39 L0 850.39 Z" class="st9"/>
+			<path d="M0 850.39 L7.04 909.5 L786.73 816.62 L790.75 850.39" class="st11"/>
 		</g>
-		<g id="shape118-355" v:mID="118" v:groupContext="shape" v:layerMember="0" transform="translate(1420.72,-279.213)">
+		<g id="shape118-331" v:mID="118" v:groupContext="shape" v:layerMember="0" transform="translate(1420.72,-279.213)">
 			<title>Динамическая соединительная линия</title>
-			<path d="M0 843.31 L30.61 843.31" class="st12"/>
+			<path d="M0 843.31 L30.61 843.31" class="st13"/>
 		</g>
 	</g>
 </svg>
